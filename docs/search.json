@@ -53,21 +53,14 @@
     "href": "publications.html",
     "title": "Publications",
     "section": "",
-    "text": "This page lists selected research outputs related to NLP, dialogue systems, multilingual corpora, RAG, and language technology evaluation.\n\n\n\nChatSubs: dialogue resources derived from OpenSubtitles for Spanish and other languages.\nesCorpiusDialog: large-scale Spanish and multilingual dialogue corpus construction.\nesCorpius-m: multilingual web corpus construction and processing.\n\n\n\n\n\nRAG-based question answering over Spanish clinical practice guidelines.\nEvaluation of open-source and proprietary language models for grounded QA.\n\n\n\n\n\nLLM-assisted bootstrapping of task-oriented dialogue systems.\nRASA and intent-based assistant bootstrapping from dialogue data.\nSGD+ and Negotiation-SGD+ dialogue resources."
+    "text": "This page lists selected research outputs related to NLP, dialogue systems, multilingual corpora, RAG, and language technology evaluation.\n\n\n\nChatSubs: dialogue resources derived from OpenSubtitles for Spanish and other languages. https://www.sciencedirect.com/science/article/pii/S2352340923006650.\nesCorpiusDialog: large-scale Spanish and multilingual dialogue corpus construction.\nesCorpius-m: multilingual web corpus construction and processing. https://www.mdpi.com/2076-3417/13/22/12155\nEscorpiusBIAS: racism and sexism bias in Spanish dialogue. https://www.mdpi.com/1999-5903/17/8/340.\n\n\n\n\n\nRAG-based question answering over Spanish clinical practice guidelines. https://www.tandfonline.com/doi/full/10.1080/0144929X.2024.2321959. https://link.springer.com/chapter/10.1007/978-3-031-74186-9_12.\n\n\n\n\n\nLLM-assisted bootstrapping of task-oriented dialogue systems. https://www.techscience.com/cmc/v87n2/66635.\nSGD+ and Negotiation-SGD+ dialogue resources: expressive set-based dialogue state tracking and negotiation."
   },
   {
     "objectID": "publications.html#selected-publications-and-research-outputs",
     "href": "publications.html#selected-publications-and-research-outputs",
     "title": "Publications",
     "section": "",
-    "text": "This page lists selected research outputs related to NLP, dialogue systems, multilingual corpora, RAG, and language technology evaluation.\n\n\n\nChatSubs: dialogue resources derived from OpenSubtitles for Spanish and other languages.\nesCorpiusDialog: large-scale Spanish and multilingual dialogue corpus construction.\nesCorpius-m: multilingual web corpus construction and processing.\n\n\n\n\n\nRAG-based question answering over Spanish clinical practice guidelines.\nEvaluation of open-source and proprietary language models for grounded QA.\n\n\n\n\n\nLLM-assisted bootstrapping of task-oriented dialogue systems.\nRASA and intent-based assistant bootstrapping from dialogue data.\nSGD+ and Negotiation-SGD+ dialogue resources."
-  },
-  {
-    "objectID": "publications.html#full-publication-list",
-    "href": "publications.html#full-publication-list",
-    "title": "Publications",
-    "section": "Full publication list",
-    "text": "Full publication list\nA complete and regularly updated publication list can be maintained here, or linked from Google Scholar, ORCID, DBLP, ACL Anthology, or institutional repositories."
+    "text": "This page lists selected research outputs related to NLP, dialogue systems, multilingual corpora, RAG, and language technology evaluation.\n\n\n\nChatSubs: dialogue resources derived from OpenSubtitles for Spanish and other languages. https://www.sciencedirect.com/science/article/pii/S2352340923006650.\nesCorpiusDialog: large-scale Spanish and multilingual dialogue corpus construction.\nesCorpius-m: multilingual web corpus construction and processing. https://www.mdpi.com/2076-3417/13/22/12155\nEscorpiusBIAS: racism and sexism bias in Spanish dialogue. https://www.mdpi.com/1999-5903/17/8/340.\n\n\n\n\n\nRAG-based question answering over Spanish clinical practice guidelines. https://www.tandfonline.com/doi/full/10.1080/0144929X.2024.2321959. https://link.springer.com/chapter/10.1007/978-3-031-74186-9_12.\n\n\n\n\n\nLLM-assisted bootstrapping of task-oriented dialogue systems. https://www.techscience.com/cmc/v87n2/66635.\nSGD+ and Negotiation-SGD+ dialogue resources: expressive set-based dialogue state tracking and negotiation."
   },
   {
     "objectID": "cv.html",
