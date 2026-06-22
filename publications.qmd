@@ -8,16 +8,16 @@ This page lists selected research outputs related to NLP, dialogue systems, mult
 
 ### Dialogue and multilingual corpora
 
-- ChatSubs: dialogue resources derived from OpenSubtitles for Spanish and other languages. [https://www.sciencedirect.com/science/article/pii/S2352340923006650](Link).
+- ChatSubs: dialogue resources derived from OpenSubtitles for Spanish and other languages. [Link](https://www.sciencedirect.com/science/article/pii/S2352340923006650).
 - esCorpiusDialog: large-scale Spanish and multilingual dialogue corpus construction.
-- esCorpius-m: multilingual web corpus construction and processing. [https://www.mdpi.com/2076-3417/13/22/12155](Link)
-- EscorpiusBIAS: racism and sexism bias in Spanish dialogue. [https://www.mdpi.com/1999-5903/17/8/340](Link).
+- esCorpius-m: multilingual web corpus construction and processing. [Link](https://www.mdpi.com/2076-3417/13/22/12155).
+- EscorpiusBIAS: racism and sexism bias in Spanish dialogue. [Link](https://www.mdpi.com/1999-5903/17/8/340).
 
 ### Retrieval-augmented generation and question answering
 
-- RAG-based question answering over Spanish clinical practice guidelines. [https://www.tandfonline.com/doi/full/10.1080/0144929X.2024.2321959](Link 1). [https://link.springer.com/chapter/10.1007/978-3-031-74186-9_12](Link 2).
+- RAG-based question answering over Spanish clinical practice guidelines. [Link 1](https://www.tandfonline.com/doi/full/10.1080/0144929X.2024.2321959). [Link 2](https://link.springer.com/chapter/10.1007/978-3-031-74186-9_12).
 
 ### Dialogue-system bootstrapping and evaluation
 
-- LLM-assisted bootstrapping of task-oriented dialogue systems. [https://www.techscience.com/cmc/v87n2/66635](Link).
+- LLM-assisted bootstrapping of task-oriented dialogue systems. [Link](https://www.techscience.com/cmc/v87n2/66635).
 - SGD+ and Negotiation-SGD+ dialogue resources: expressive set-based dialogue state tracking and negotiation.
