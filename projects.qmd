@@ -10,6 +10,8 @@ Explored whether contemporary LLMs can bootstrap intent-based, task-oriented dia
 
 **Topics:** LLMs, dialogue systems, task-oriented assistants, bootstrapping, evaluation.
 
+**Link**: [https://github.com/trustboost-ugr/Logs2Chatbot](https://github.com/trustboost-ugr/Logs2Chatbot)
+
 ---
 
 ### Negotiation-SGD+
@@ -33,6 +35,8 @@ Developed and evaluated retrieval-augmented question-answering systems over Span
 Contributed to large-scale corpus construction for Spanish and other languages, including dialogue-oriented resources and web-scale corpora with language identification, cleaning, deduplication, and traceability.
 
 **Topics:** corpus construction, multilingual NLP, data quality, dialogue corpora.
+
+**Link**: [https://github.com/conversa-ai](https://github.com/conversa-ai)
 
 ---
 
