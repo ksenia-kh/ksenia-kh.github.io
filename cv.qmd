@@ -4,6 +4,25 @@ title: "CV"
 
 ## CV
 
-My CV is available on request and can also be linked here as a PDF.
-
 [Download CV](files/Ksenia_Kharitonova_CV.pdf)
+
+## Profile
+
+AI researcher and NLP engineer with a PhD in Artificial Intelligence. Specialized in large language models, dialogue systems, RAG, multilingual corpora, synthetic dialogue generation, and evaluation of language technologies.
+
+## Core areas
+
+- Natural language processing
+- Large language models
+- Retrieval-augmented generation
+- Dialogue systems
+- Multilingual corpora
+- Synthetic data generation
+- Evaluation of LLM and RAG systems
+- Public-sector AI prototypes
+- MLOps for applied AI systems
+
+## Links
+
+- [GitHub](https://github.com/ksenia-kh)
+- [LinkedIn](https://www.linkedin.com/in/ksenia-kharitonova-5680609/)

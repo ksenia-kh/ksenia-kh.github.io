@@ -74,13 +74,34 @@
     "href": "cv.html",
     "title": "CV",
     "section": "",
-    "text": "My CV is available on request and can also be linked here as a PDF.\nDownload CV"
+    "text": "Download CV"
   },
   {
     "objectID": "cv.html#cv",
     "href": "cv.html#cv",
     "title": "CV",
     "section": "",
-    "text": "My CV is available on request and can also be linked here as a PDF.\nDownload CV"
+    "text": "Download CV"
+  },
+  {
+    "objectID": "cv.html#profile",
+    "href": "cv.html#profile",
+    "title": "CV",
+    "section": "Profile",
+    "text": "Profile\nAI researcher and NLP engineer with a PhD in Artificial Intelligence. Specialized in large language models, dialogue systems, RAG, multilingual corpora, synthetic dialogue generation, and evaluation of language technologies."
+  },
+  {
+    "objectID": "cv.html#core-areas",
+    "href": "cv.html#core-areas",
+    "title": "CV",
+    "section": "Core areas",
+    "text": "Core areas\n\nNatural language processing\nLarge language models\nRetrieval-augmented generation\nDialogue systems\nMultilingual corpora\nSynthetic data generation\nEvaluation of LLM and RAG systems\nPublic-sector AI prototypes\nMLOps for applied AI systems"
+  },
+  {
+    "objectID": "cv.html#links",
+    "href": "cv.html#links",
+    "title": "CV",
+    "section": "Links",
+    "text": "Links\n\nGitHub\nLinkedIn"
   }
 ]
