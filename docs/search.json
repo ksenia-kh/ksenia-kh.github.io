@@ -1,0 +1,86 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Ksenia Kharitonova",
+    "section": "",
+    "text": "title: “Ksenia Kharitonova”"
+  },
+  {
+    "objectID": "index.html#about",
+    "href": "index.html#about",
+    "title": "Ksenia Kharitonova",
+    "section": "About",
+    "text": "About\nI am an AI researcher and NLP engineer with a PhD in Artificial Intelligence. My work focuses on practical and research-oriented NLP systems, including dialogue systems, RAG pipelines, multilingual corpora, LLM-assisted data generation, evaluation of conversational systems, and responsible deployment of language technologies.\nI have worked across academic research, applied AI prototypes, and data-intensive NLP projects. My previous professional background in economics, mathematics, investment banking, private equity, and consulting gives me a strong profile for AI work involving economic data, financial data, public-sector systems, and decision-support applications."
+  },
+  {
+    "objectID": "index.html#research-and-engineering-interests",
+    "href": "index.html#research-and-engineering-interests",
+    "title": "Ksenia Kharitonova",
+    "section": "Research and engineering interests",
+    "text": "Research and engineering interests\n\nLarge language models and evaluation\nRetrieval-augmented generation\nDialogue systems and task-oriented assistants\nMultilingual and low-resource NLP\nSynthetic dialogue generation\nInformation extraction and corpus construction\nAI systems for public administration and decision support\nMLOps for LLM and RAG systems"
+  },
+  {
+    "objectID": "index.html#selected-work",
+    "href": "index.html#selected-work",
+    "title": "Ksenia Kharitonova",
+    "section": "Selected work",
+    "text": "Selected work\n\nDialogue systems and negotiation datasets\nI work on task-oriented dialogue systems, including LLM-assisted generation and evaluation of negotiation-style dialogues with constraints over time, location, services, and user preferences.\n\n\nClinical and public-sector RAG\nI have developed and evaluated RAG-based question-answering systems over Spanish clinical practice guidelines and public-sector administrative information.\n\n\nMultilingual corpora\nI have contributed to the construction and evaluation of large-scale multilingual dialogue and web corpora, with attention to Spanish and other languages of Spain.\n\n\nLLM-assisted bootstrapping of assistants\nI have worked on using LLMs to bootstrap structured assistant flows from raw dialogue data and domain-specific interaction patterns."
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "Ksenia Kharitonova",
+    "section": "Contact",
+    "text": "Contact\nThe best way to contact me professionally is through LinkedIn or GitHub.\n\nGitHub: github.com/ksenia-kh\nLinkedIn: linkedin.com/in/ksenia-kharitonova-5680609"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Explored whether contemporary LLMs can bootstrap intent-based, task-oriented dialogue agents in a proprietary dialogue-system framework. The work involved converting raw dialogues into executable assistant flows, testing generated flows, and documenting recurring DSL, schema, action, and runtime failure modes.\nTopics: LLMs, dialogue systems, task-oriented assistants, bootstrapping, evaluation.\n\n\n\n\nWork on synthetic and semi-structured negotiation dialogues for task-oriented systems. The project focuses on controlled negotiation over admissible universes such as time, location, service constraints, priority trade-offs, and user-preferred compromises.\nTopics: dialogue systems, negotiation, constraint satisfaction, synthetic data, evaluation.\n\n\n\n\nDeveloped and evaluated retrieval-augmented question-answering systems over Spanish clinical practice guidelines. The work included strict grounding, refusal behavior, reranking, hybrid retrieval, and expert-oriented evaluation.\nTopics: RAG, medical NLP, evidence-grounded QA, Spanish NLP, evaluation.\n\n\n\n\nContributed to large-scale corpus construction for Spanish and other languages, including dialogue-oriented resources and web-scale corpora with language identification, cleaning, deduplication, and traceability.\nTopics: corpus construction, multilingual NLP, data quality, dialogue corpora.\n\n\n\n\nWorked on applied AI prototypes involving administrative question answering, temporal expression parsing, and conversational access to public-sector information.\nTopics: public-sector AI, RAG, temporal parsing, MCP, conversational interfaces."
+  },
+  {
+    "objectID": "projects.html#selected-projects",
+    "href": "projects.html#selected-projects",
+    "title": "Projects",
+    "section": "",
+    "text": "Explored whether contemporary LLMs can bootstrap intent-based, task-oriented dialogue agents in a proprietary dialogue-system framework. The work involved converting raw dialogues into executable assistant flows, testing generated flows, and documenting recurring DSL, schema, action, and runtime failure modes.\nTopics: LLMs, dialogue systems, task-oriented assistants, bootstrapping, evaluation.\n\n\n\n\nWork on synthetic and semi-structured negotiation dialogues for task-oriented systems. The project focuses on controlled negotiation over admissible universes such as time, location, service constraints, priority trade-offs, and user-preferred compromises.\nTopics: dialogue systems, negotiation, constraint satisfaction, synthetic data, evaluation.\n\n\n\n\nDeveloped and evaluated retrieval-augmented question-answering systems over Spanish clinical practice guidelines. The work included strict grounding, refusal behavior, reranking, hybrid retrieval, and expert-oriented evaluation.\nTopics: RAG, medical NLP, evidence-grounded QA, Spanish NLP, evaluation.\n\n\n\n\nContributed to large-scale corpus construction for Spanish and other languages, including dialogue-oriented resources and web-scale corpora with language identification, cleaning, deduplication, and traceability.\nTopics: corpus construction, multilingual NLP, data quality, dialogue corpora.\n\n\n\n\nWorked on applied AI prototypes involving administrative question answering, temporal expression parsing, and conversational access to public-sector information.\nTopics: public-sector AI, RAG, temporal parsing, MCP, conversational interfaces."
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "This page lists selected research outputs related to NLP, dialogue systems, multilingual corpora, RAG, and language technology evaluation.\n\n\n\nChatSubs: dialogue resources derived from OpenSubtitles for Spanish and other languages.\nesCorpiusDialog: large-scale Spanish and multilingual dialogue corpus construction.\nesCorpius-m: multilingual web corpus construction and processing.\n\n\n\n\n\nRAG-based question answering over Spanish clinical practice guidelines.\nEvaluation of open-source and proprietary language models for grounded QA.\n\n\n\n\n\nLLM-assisted bootstrapping of task-oriented dialogue systems.\nRASA and intent-based assistant bootstrapping from dialogue data.\nSGD+ and Negotiation-SGD+ dialogue resources."
+  },
+  {
+    "objectID": "publications.html#selected-publications-and-research-outputs",
+    "href": "publications.html#selected-publications-and-research-outputs",
+    "title": "Publications",
+    "section": "",
+    "text": "This page lists selected research outputs related to NLP, dialogue systems, multilingual corpora, RAG, and language technology evaluation.\n\n\n\nChatSubs: dialogue resources derived from OpenSubtitles for Spanish and other languages.\nesCorpiusDialog: large-scale Spanish and multilingual dialogue corpus construction.\nesCorpius-m: multilingual web corpus construction and processing.\n\n\n\n\n\nRAG-based question answering over Spanish clinical practice guidelines.\nEvaluation of open-source and proprietary language models for grounded QA.\n\n\n\n\n\nLLM-assisted bootstrapping of task-oriented dialogue systems.\nRASA and intent-based assistant bootstrapping from dialogue data.\nSGD+ and Negotiation-SGD+ dialogue resources."
+  },
+  {
+    "objectID": "publications.html#full-publication-list",
+    "href": "publications.html#full-publication-list",
+    "title": "Publications",
+    "section": "Full publication list",
+    "text": "Full publication list\nA complete and regularly updated publication list can be maintained here, or linked from Google Scholar, ORCID, DBLP, ACL Anthology, or institutional repositories."
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "CV",
+    "section": "",
+    "text": "My CV is available on request and can also be linked here as a PDF.\nDownload CV"
+  },
+  {
+    "objectID": "cv.html#cv",
+    "href": "cv.html#cv",
+    "title": "CV",
+    "section": "",
+    "text": "My CV is available on request and can also be linked here as a PDF.\nDownload CV"
+  }
+]

@@ -1,0 +1,48 @@
+.hero {
+  padding: 3.5rem 2rem;
+  border-radius: 1.25rem;
+  background: #f7f7f9;
+  margin-bottom: 2rem;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.hero p {
+  font-size: 1.15rem;
+  max-width: 850px;
+}
+
+.btn {
+  display: inline-block;
+  margin-right: 0.75rem;
+  margin-top: 1rem;
+  padding: 0.7rem 1rem;
+  border-radius: 0.5rem;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background: #1f2937;
+  color: white;
+}
+
+.btn-secondary {
+  background: #e5e7eb;
+  color: #111827;
+}
+
+.content {
+  max-width: 980px;
+}
+
+h2 {
+  margin-top: 2rem;
+}
+
+h3 {
+  margin-top: 1.5rem;
+}

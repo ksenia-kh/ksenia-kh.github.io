@@ -1,0 +1,9 @@
+---
+title: "CV"
+---
+
+## CV
+
+My CV is available on request and can also be linked here as a PDF.
+
+[Download CV](files/Ksenia_Kharitonova_CV.pdf)

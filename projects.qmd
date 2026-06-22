@@ -1,0 +1,43 @@
+---
+title: "Projects"
+---
+
+## Selected projects
+
+### LLM-assisted bootstrapping of task-oriented dialogue agents
+
+Explored whether contemporary LLMs can bootstrap intent-based, task-oriented dialogue agents in a proprietary dialogue-system framework. The work involved converting raw dialogues into executable assistant flows, testing generated flows, and documenting recurring DSL, schema, action, and runtime failure modes.
+
+**Topics:** LLMs, dialogue systems, task-oriented assistants, bootstrapping, evaluation.
+
+---
+
+### Negotiation-SGD+
+
+Work on synthetic and semi-structured negotiation dialogues for task-oriented systems. The project focuses on controlled negotiation over admissible universes such as time, location, service constraints, priority trade-offs, and user-preferred compromises.
+
+**Topics:** dialogue systems, negotiation, constraint satisfaction, synthetic data, evaluation.
+
+---
+
+### Clinical RAG over Spanish practice guidelines
+
+Developed and evaluated retrieval-augmented question-answering systems over Spanish clinical practice guidelines. The work included strict grounding, refusal behavior, reranking, hybrid retrieval, and expert-oriented evaluation.
+
+**Topics:** RAG, medical NLP, evidence-grounded QA, Spanish NLP, evaluation.
+
+---
+
+### Multilingual dialogue and web corpora
+
+Contributed to large-scale corpus construction for Spanish and other languages, including dialogue-oriented resources and web-scale corpora with language identification, cleaning, deduplication, and traceability.
+
+**Topics:** corpus construction, multilingual NLP, data quality, dialogue corpora.
+
+---
+
+### Public-sector AI prototypes
+
+Worked on applied AI prototypes involving administrative question answering, temporal expression parsing, and conversational access to public-sector information.
+
+**Topics:** public-sector AI, RAG, temporal parsing, MCP, conversational interfaces.

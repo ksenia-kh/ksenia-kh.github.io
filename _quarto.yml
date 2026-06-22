@@ -1,0 +1,31 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Ksenia Kharitonova"
+  site-url: "https://ksenia-kh.github.io"
+  description: "Personal landing page of Ksenia Kharitonova, AI researcher and NLP engineer."
+  navbar:
+    title: "Ksenia Kharitonova"
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "Projects"
+        href: projects.qmd
+      - text: "Publications"
+        href: publications.qmd
+      - text: "CV"
+        href: cv.qmd
+    right:
+      - icon: github
+        href: https://github.com/ksenia-kh
+      - text: "LinkedIn"
+        href: https://www.linkedin.com/in/ksenia-kharitonova-5680609/
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    page-layout: full

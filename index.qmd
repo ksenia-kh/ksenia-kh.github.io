@@ -1,0 +1,60 @@
+--
+title: "Ksenia Kharitonova"
+---
+
+::: {.hero}
+
+# Ksenia Kharitonova
+
+**AI Researcher | NLP Engineer | PhD in Artificial Intelligence**
+
+I work on natural language processing, large language models, retrieval-augmented generation, dialogue systems, multilingual corpora, and evaluation of language technologies.
+
+My background combines academic AI research, applied NLP engineering, public-sector AI prototypes, and earlier experience in finance, investment analysis, and consulting.
+
+[GitHub](https://github.com/ksenia-kh){.btn .btn-primary}
+[LinkedIn](https://www.linkedin.com/in/ksenia-kharitonova-5680609/){.btn .btn-secondary}
+
+:::
+
+## About
+
+I am an AI researcher and NLP engineer with a PhD in Artificial Intelligence. My work focuses on practical and research-oriented NLP systems, including dialogue systems, RAG pipelines, multilingual corpora, LLM-assisted data generation, evaluation of conversational systems, and responsible deployment of language technologies.
+
+I have worked across academic research, applied AI prototypes, and data-intensive NLP projects. My previous professional background in economics, mathematics, investment banking, private equity, and consulting gives me a strong profile for AI work involving economic data, financial data, public-sector systems, and decision-support applications.
+
+## Research and engineering interests
+
+- Large language models and evaluation
+- Retrieval-augmented generation
+- Dialogue systems and task-oriented assistants
+- Multilingual and low-resource NLP
+- Synthetic dialogue generation
+- Information extraction and corpus construction
+- AI systems for public administration and decision support
+- MLOps for LLM and RAG systems
+
+## Selected work
+
+### Dialogue systems and negotiation datasets
+
+I work on task-oriented dialogue systems, including LLM-assisted generation and evaluation of negotiation-style dialogues with constraints over time, location, services, and user preferences.
+
+### Clinical and public-sector RAG
+
+I have developed and evaluated RAG-based question-answering systems over Spanish clinical practice guidelines and public-sector administrative information.
+
+### Multilingual corpora
+
+I have contributed to the construction and evaluation of large-scale multilingual dialogue and web corpora, with attention to Spanish and other languages of Spain.
+
+### LLM-assisted bootstrapping of assistants
+
+I have worked on using LLMs to bootstrap structured assistant flows from raw dialogue data and domain-specific interaction patterns.
+
+## Contact
+
+The best way to contact me professionally is through LinkedIn or GitHub.
+
+- GitHub: [github.com/ksenia-kh](https://github.com/ksenia-kh)
+- LinkedIn: [linkedin.com/in/ksenia-kharitonova-5680609](https://www.linkedin.com/in/ksenia-kharitonova-5680609/)

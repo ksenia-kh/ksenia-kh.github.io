@@ -1,0 +1,28 @@
+---
+title: "Publications"
+---
+
+## Selected publications and research outputs
+
+This page lists selected research outputs related to NLP, dialogue systems, multilingual corpora, RAG, and language technology evaluation.
+
+### Dialogue and multilingual corpora
+
+- ChatSubs: dialogue resources derived from OpenSubtitles for Spanish and other languages.
+- esCorpiusDialog: large-scale Spanish and multilingual dialogue corpus construction.
+- esCorpius-m: multilingual web corpus construction and processing.
+
+### Retrieval-augmented generation and question answering
+
+- RAG-based question answering over Spanish clinical practice guidelines.
+- Evaluation of open-source and proprietary language models for grounded QA.
+
+### Dialogue-system bootstrapping and evaluation
+
+- LLM-assisted bootstrapping of task-oriented dialogue systems.
+- RASA and intent-based assistant bootstrapping from dialogue data.
+- SGD+ and Negotiation-SGD+ dialogue resources.
+
+## Full publication list
+
+A complete and regularly updated publication list can be maintained here, or linked from Google Scholar, ORCID, DBLP, ACL Anthology, or institutional repositories.
