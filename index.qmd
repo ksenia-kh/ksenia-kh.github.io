@@ -9,7 +9,7 @@ description: "AI researcher and NLP engineer building and evaluating language sy
 
 I build and evaluate language systems that help people find information and complete structured tasks. My work combines large language models with retrieval, structured dialogue, tool and API integration, and careful evaluation. I focus on what happens when a system has to follow constraints or support an answer with evidence.
 
-I hold a [research appointment at the University of Granada](https://www.ugr.es/personal/ksenia-kharitonova-2) and work concurrently as a [Senior Data Scientist at LHF Labs](https://www.lhf.ai/en/about-us/). I [completed my PhD cum laude at the University of Granada in 2026](https://lsi.ugr.es/investigacion/tesis), where I studied hybrid approaches to task-oriented conversational systems.
+I hold a [researcher position at the University of Granada](https://www.ugr.es/personal/ksenia-kharitonova-2) and work concurrently as a [Senior Data Scientist at LHF Labs](https://www.lhf.ai/en/about-us/). I [completed my PhD cum laude at the University of Granada in 2026](https://lsi.ugr.es/investigacion/tesis), where I studied hybrid approaches to task-oriented conversational systems.
 
 [Selected work](projects.qmd){.btn .btn-primary}
 [Experience & CV](cv.qmd){.btn .btn-secondary}
