@@ -1,47 +1,36 @@
 ---
-title: "Projects"
+title: "Selected work"
+description: "Selected research and engineering projects in conversational AI, evidence-grounded question answering, public-data tools, and multilingual NLP."
 ---
 
-## Selected projects
+These cases show how I move between a research question and an artifact: executable dialogue projects, offline question-answering prototypes, a typed data-access layer, and released language resources. Some outputs are public; the secondment case is described only at the level that can be shared. Each case has a different technical boundary and level of maturity.
 
-### LLM-assisted bootstrapping of task-oriented dialogue agents
+### From dialogue logs to executable task-oriented systems {#logs2chatbot}
 
-Explored whether contemporary LLMs can bootstrap intent-based, task-oriented dialogue agents in a proprietary dialogue-system framework. The work involved converting raw dialogues into executable assistant flows, testing generated flows, and documenting recurring DSL, schema, action, and runtime failure modes.
+Dialogue logs contain examples of user behaviour, but they do not provide the intents, entities, rules, and actions required by an executable assistant. In a University of Granada research team, I co-designed and implemented Logs2Chatbot: a workflow that used four families of large language models to generate eight single-domain Rasa projects from English and French dialogue corpora. I worked on the software, validation, data preparation, analysis, and evaluation. The workflow first normalized and validated generated artifacts, then exercised the assistants with scripted conversations and targeted repairs. Every generated project needed correction; after that process, each completed at least 70% of the test tasks in the paper's evaluation. The public repository contains the prompts, generation scripts, test harness, and final Rasa projects. This is a research prototype over two corpora, not evidence of a production deployment or general performance across domains.
 
-**Topics:** LLMs, dialogue systems, task-oriented assistants, bootstrapping, evaluation.
+**Evidence:** [Paper](https://doi.org/10.32604/cmc.2026.075777) · [Code](https://github.com/trustboost-ugr/Logs2Chatbot) · [Publication entry](publications.qmd#logs2chatbot-publication)
 
-**Link**: [https://github.com/trustboost-ugr/Logs2Chatbot](https://github.com/trustboost-ugr/Logs2Chatbot)
+### Transferring the workflow to an underdocumented platform {#proprietary-dialogue-secondment}
 
----
+During a 2025 PhD secondment with RWTH Aachen University and AppTek, I tested whether an LLM-assisted development workflow could transfer from an open platform to an underdocumented proprietary framework for task-oriented dialogue. I designed a constrained generation interface that supplied the model with the permitted framework concepts, required an inspectable task specification alongside executable flow code, and treated every generated artifact as a draft. Platform validation drove structural repairs; scripted dialogue probes then tested observable behaviour such as information capture, clarification, recovery, and clean termination. I first developed and debugged four single-domain assistants on MultiWOZ 2.2, then adapted the process to approved internal dialogue material without exposing the data or framework artifacts. The work produced runnable research prototypes and a catalogue of recurring repair patterns. It remains exploratory work documented in an unfinished internal report, with no public code or claim of production deployment.
 
-### Negotiation-SGD+
+**Evidence:** [Official secondment record](https://secretariageneral.ugr.es/sites/webugr/secretariageneral/public/inline-files/BOUGR/296/Bolet%C3%ADn%20Oficial%20de%20la%20Universidad%20de%20Granada%20n%C2%BA%20296_36.pdf) · [Experience context](cv.qmd)
 
-Work on synthetic and semi-structured negotiation dialogues for task-oriented systems. The project focuses on controlled negotiation over admissible universes such as time, location, service constraints, priority trade-offs, and user-preferred compromises.
+### Evidence-grounded question answering over clinical guidelines {#evidence-grounded-qa}
 
-**Topics:** dialogue systems, negotiation, constraint satisfaction, synthetic data, evaluation.
+Clinical questions make the source of an answer as important as its wording. In collaborative research at the University of Granada, I built and evaluated offline question-answering prototypes over official Spanish clinical practice guidelines. The first study retrieved guideline paragraphs about depression and attention-deficit/hyperactivity disorder and supplied them as context to several generative models; two medical experts assessed coherence, correctness, and evidence support. A follow-up study broadened the comparison to four guidelines and examined reliability and traceability with medical-expert evaluation. These papers report two related experiments, rather than one deployed system. They support claims about retrieval, constrained use of source passages, and offline human evaluation; they do not establish clinical safety, patient benefit, or use in care.
 
----
+**Evidence:** [Mental-health QA paper](https://doi.org/10.1080/0144929X.2024.2321959) · [Four-guideline QA paper](https://doi.org/10.1007/978-3-031-74186-9_12) · [Publication entries](publications.qmd#clinical-qa-publications)
 
-### Clinical RAG over Spanish practice guidelines
+### A typed tool layer for Spain's public grants data {#bdns-mcp}
 
-Developed and evaluated retrieval-augmented question-answering systems over Spanish clinical practice guidelines. The work included strict grounding, refusal behavior, reranking, hybrid retrieval, and expert-oriented evaluation.
+Spain's National Subsidies Database exposes valuable public information, but its APIs often require official catalogue identifiers rather than the names people naturally use. At LHF Labs, I implemented and extended a Model Context Protocol server prototype that maps readable descriptions to those identifiers, returns structured ambiguity or incompatibility errors, and normalizes results behind typed tool boundaries. The prototype also includes tests and opt-in audit traces designed to avoid retaining beneficiary names and identifiers in the relevant workflows. This separation matters: a language model can interpret a request, while deterministic resolution and API validation control what reaches the registry. The server does not include a user interface, deployment stack, built-in model router, or a system for deciding legal eligibility. I do not describe it as a deployed service.
 
-**Topics:** RAG, medical NLP, evidence-grounded QA, Spanish NLP, evaluation.
+**Evidence:** [Official SNPSAP API](https://www.infosubvenciones.es/bdnstrans/GE/es/doc) · [Experience context](cv.qmd)
 
----
+### Multilingual data, model adaptation, and evaluation {#multilingual-data}
 
-### Multilingual dialogue and web corpora
+Models and evaluations inherit the limits of their language resources. I conceived and implemented the processing software for ChatSubs, which extracts dialogues in Spanish, Catalan, Basque, and Galician from film subtitles; the released dataset supports reproducible study, while its paper documents limits introduced by subtitle formatting and translated language. ChatSubs later became one source in esCorpiusDialog, a separate, broader collection that also draws on books and online discussions. My other collaborative work asks different questions: I contributed to the design and interpretation of esCorpius-m, a multilingual web corpus, and developed data and evaluation methods for EsCorpiusBias, a contextual Spanish resource for studying racism and sexism detection. Earlier at the Barcelona Supercomputing Center, I worked on model adaptation and evaluation for low-resource multilingual machine translation. Together, these projects show how corpus decisions, model development, and evaluation inform one another without treating distinct resources as interchangeable.
 
-Contributed to large-scale corpus construction for Spanish and other languages, including dialogue-oriented resources and web-scale corpora with language identification, cleaning, deduplication, and traceability.
-
-**Topics:** corpus construction, multilingual NLP, data quality, dialogue corpora.
-
-**Link**: [https://github.com/conversa-ai](https://github.com/conversa-ai)
-
----
-
-### Public-sector AI prototypes
-
-Worked on applied AI prototypes involving administrative question answering, temporal expression parsing, and conversational access to public-sector information.
-
-**Topics:** public-sector AI, RAG, temporal parsing, MCP, conversational interfaces.
+**Evidence:** [ChatSubs paper](https://doi.org/10.1016/j.dib.2023.109565) · [Code](https://github.com/conversa-ai/ChatSubs) · [Dataset](https://doi.org/10.5281/zenodo.8220853) · [Related publications and datasets](publications.qmd#multilingual-publications)

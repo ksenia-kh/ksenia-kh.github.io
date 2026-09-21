@@ -4,97 +4,97 @@
     "href": "index.html",
     "title": "Ksenia Kharitonova",
     "section": "",
-    "text": "AI Researcher | NLP Engineer | PhD in Artificial Intelligence\nI work on natural language processing, large language models, retrieval-augmented generation, dialogue systems, multilingual corpora, and evaluation of language technologies.\nMy background combines academic AI research, applied NLP engineering, public-sector AI prototypes, and earlier experience in finance, investment analysis, and consulting.\nGitHub LinkedIn"
+    "text": "AI researcher and NLP engineer\nI build and evaluate language systems that help people find information and complete structured tasks. My work combines large language models with retrieval, structured dialogue, tool and API integration, and careful evaluation. I focus on what happens when a system has to follow constraints or support an answer with evidence.\nI hold a research appointment at the University of Granada and work concurrently as a Senior Data Scientist at LHF Labs. I completed my PhD cum laude at the University of Granada in 2026, where I studied hybrid approaches to task-oriented conversational systems.\nSelected work Experience & CV"
   },
   {
-    "objectID": "index.html#about",
-    "href": "index.html#about",
+    "objectID": "index.html#how-my-work-connects",
+    "href": "index.html#how-my-work-connects",
     "title": "Ksenia Kharitonova",
-    "section": "About",
-    "text": "About\nI am an AI researcher and NLP engineer with a PhD in Artificial Intelligence. My work focuses on practical and research-oriented NLP systems, including dialogue systems, RAG pipelines, multilingual corpora, LLM-assisted data generation, evaluation of conversational systems, and responsible deployment of language technologies.\nI have worked across academic research, applied AI prototypes, and data-intensive NLP projects. My previous professional background in economics, mathematics, investment banking, private equity, and consulting gives me a strong profile for AI work involving economic data, financial data, public-sector systems, and decision-support applications."
+    "section": "How my work connects",
+    "text": "How my work connects\nA language system needs more than a model response. Language resources provide material for training and analysis; retrieval brings external evidence into an answer; dialogue state, schemas, and tools represent the task a user is trying to complete; and evaluation tests whether the system behaves as intended. My projects use different architectures, but they share that practical concern: making the system’s sources, constraints, and failures inspectable.\nMy route into this work was cumulative rather than planned from the start. Economics and mathematics gave me a quantitative foundation, and earlier work in finance and consulting made practical decision-making part of how I frame problems. I later moved into artificial intelligence through a master’s degree, multilingual language technology at the Barcelona Supercomputing Center, and then concurrent research and engineering roles. Work on resources such as ChatSubs and on low-resource machine translation still informs how I think about the data beneath current conversational systems."
   },
   {
-    "objectID": "index.html#research-and-engineering-interests",
-    "href": "index.html#research-and-engineering-interests",
+    "objectID": "index.html#three-examples",
+    "href": "index.html#three-examples",
     "title": "Ksenia Kharitonova",
-    "section": "Research and engineering interests",
-    "text": "Research and engineering interests\n\nLarge language models and evaluation\nRetrieval-augmented generation\nDialogue systems and task-oriented assistants\nMultilingual and low-resource NLP\nSynthetic dialogue generation\nInformation extraction and corpus construction\nAI systems for public administration and decision support\nMLOps for LLM and RAG systems"
+    "section": "Three examples",
+    "text": "Three examples\n\nTurning dialogue logs into testable assistants\nRaw dialogue logs do not directly define a working task-oriented assistant. For Logs2Chatbot, I helped design and implement a public workflow that generates Rasa projects, validates the resulting artifacts, runs scripted conversations, and repairs recurring failures; the accompanying paper reports where this process worked and where targeted correction remained necessary.\n\n\nAnswering from clinical evidence\nA fluent answer is not enough when a reader needs to know what supports it. In two research studies on clinical question answering, I built and evaluated offline prototypes that retrieved passages from Spanish clinical practice guidelines and used them as context for generated answers, with medical experts assessing answer quality and evidence support.\n\n\nConnecting conversation to public data\nPublic registries often expect catalogue identifiers while people ask with place names, programme names, or incomplete descriptions. I implemented and extended a BDNS MCP server prototype that resolves readable inputs against official catalogues, rejects ambiguous combinations, and exposes typed access to Spain’s grants data while keeping the server boundary explicit."
   },
   {
-    "objectID": "index.html#selected-work",
-    "href": "index.html#selected-work",
+    "objectID": "index.html#get-in-touch",
+    "href": "index.html#get-in-touch",
     "title": "Ksenia Kharitonova",
-    "section": "Selected work",
-    "text": "Selected work\n\nDialogue systems and negotiation datasets\nI work on task-oriented dialogue systems, including LLM-assisted generation and evaluation of negotiation-style dialogues with constraints over time, location, services, and user preferences.\n\n\nClinical and public-sector RAG\nI have developed and evaluated RAG-based question-answering systems over Spanish clinical practice guidelines and public-sector administrative information.\n\n\nMultilingual corpora\nI have contributed to the construction and evaluation of large-scale multilingual dialogue and web corpora, with attention to Spanish and other languages of Spain.\n\n\nLLM-assisted bootstrapping of assistants\nI have worked on using LLMs to bootstrap structured assistant flows from raw dialogue data and domain-specific interaction patterns."
-  },
-  {
-    "objectID": "index.html#contact",
-    "href": "index.html#contact",
-    "title": "Ksenia Kharitonova",
-    "section": "Contact",
-    "text": "Contact\nThe best way to contact me professionally is through LinkedIn or GitHub.\n\nGitHub: github.com/ksenia-kh\nLinkedIn: linkedin.com/in/ksenia-kharitonova-5680609"
+    "section": "Get in touch",
+    "text": "Get in touch\nI welcome conversations about applied research, conversational systems, and NLP engineering. The best professional contact route is LinkedIn.\nGoogle Scholar · ORCID · GitHub · LinkedIn"
   },
   {
     "objectID": "projects.html",
     "href": "projects.html",
-    "title": "Projects",
+    "title": "Selected work",
     "section": "",
-    "text": "Explored whether contemporary LLMs can bootstrap intent-based, task-oriented dialogue agents in a proprietary dialogue-system framework. The work involved converting raw dialogues into executable assistant flows, testing generated flows, and documenting recurring DSL, schema, action, and runtime failure modes.\nTopics: LLMs, dialogue systems, task-oriented assistants, bootstrapping, evaluation.\nLink: https://github.com/trustboost-ugr/Logs2Chatbot\n\n\n\n\nWork on synthetic and semi-structured negotiation dialogues for task-oriented systems. The project focuses on controlled negotiation over admissible universes such as time, location, service constraints, priority trade-offs, and user-preferred compromises.\nTopics: dialogue systems, negotiation, constraint satisfaction, synthetic data, evaluation.\n\n\n\n\nDeveloped and evaluated retrieval-augmented question-answering systems over Spanish clinical practice guidelines. The work included strict grounding, refusal behavior, reranking, hybrid retrieval, and expert-oriented evaluation.\nTopics: RAG, medical NLP, evidence-grounded QA, Spanish NLP, evaluation.\n\n\n\n\nContributed to large-scale corpus construction for Spanish and other languages, including dialogue-oriented resources and web-scale corpora with language identification, cleaning, deduplication, and traceability.\nTopics: corpus construction, multilingual NLP, data quality, dialogue corpora.\nLink: https://github.com/conversa-ai\n\n\n\n\nWorked on applied AI prototypes involving administrative question answering, temporal expression parsing, and conversational access to public-sector information.\nTopics: public-sector AI, RAG, temporal parsing, MCP, conversational interfaces."
-  },
-  {
-    "objectID": "projects.html#selected-projects",
-    "href": "projects.html#selected-projects",
-    "title": "Projects",
-    "section": "",
-    "text": "Explored whether contemporary LLMs can bootstrap intent-based, task-oriented dialogue agents in a proprietary dialogue-system framework. The work involved converting raw dialogues into executable assistant flows, testing generated flows, and documenting recurring DSL, schema, action, and runtime failure modes.\nTopics: LLMs, dialogue systems, task-oriented assistants, bootstrapping, evaluation.\nLink: https://github.com/trustboost-ugr/Logs2Chatbot\n\n\n\n\nWork on synthetic and semi-structured negotiation dialogues for task-oriented systems. The project focuses on controlled negotiation over admissible universes such as time, location, service constraints, priority trade-offs, and user-preferred compromises.\nTopics: dialogue systems, negotiation, constraint satisfaction, synthetic data, evaluation.\n\n\n\n\nDeveloped and evaluated retrieval-augmented question-answering systems over Spanish clinical practice guidelines. The work included strict grounding, refusal behavior, reranking, hybrid retrieval, and expert-oriented evaluation.\nTopics: RAG, medical NLP, evidence-grounded QA, Spanish NLP, evaluation.\n\n\n\n\nContributed to large-scale corpus construction for Spanish and other languages, including dialogue-oriented resources and web-scale corpora with language identification, cleaning, deduplication, and traceability.\nTopics: corpus construction, multilingual NLP, data quality, dialogue corpora.\nLink: https://github.com/conversa-ai\n\n\n\n\nWorked on applied AI prototypes involving administrative question answering, temporal expression parsing, and conversational access to public-sector information.\nTopics: public-sector AI, RAG, temporal parsing, MCP, conversational interfaces."
+    "text": "These cases show how I move between a research question and an artifact: executable dialogue projects, offline question-answering prototypes, a typed data-access layer, and released language resources. Some outputs are public; the secondment case is described only at the level that can be shared. Each case has a different technical boundary and level of maturity.\n\nFrom dialogue logs to executable task-oriented systems\nDialogue logs contain examples of user behaviour, but they do not provide the intents, entities, rules, and actions required by an executable assistant. In a University of Granada research team, I co-designed and implemented Logs2Chatbot: a workflow that used four families of large language models to generate eight single-domain Rasa projects from English and French dialogue corpora. I worked on the software, validation, data preparation, analysis, and evaluation. The workflow first normalized and validated generated artifacts, then exercised the assistants with scripted conversations and targeted repairs. Every generated project needed correction; after that process, each completed at least 70% of the test tasks in the paper’s evaluation. The public repository contains the prompts, generation scripts, test harness, and final Rasa projects. This is a research prototype over two corpora, not evidence of a production deployment or general performance across domains.\nEvidence: Paper · Code · Publication entry\n\n\nTransferring the workflow to an underdocumented platform\nDuring a 2025 PhD secondment with RWTH Aachen University and AppTek, I tested whether an LLM-assisted development workflow could transfer from an open platform to an underdocumented proprietary framework for task-oriented dialogue. I designed a constrained generation interface that supplied the model with the permitted framework concepts, required an inspectable task specification alongside executable flow code, and treated every generated artifact as a draft. Platform validation drove structural repairs; scripted dialogue probes then tested observable behaviour such as information capture, clarification, recovery, and clean termination. I first developed and debugged four single-domain assistants on MultiWOZ 2.2, then adapted the process to approved internal dialogue material without exposing the data or framework artifacts. The work produced runnable research prototypes and a catalogue of recurring repair patterns. It remains exploratory work documented in an unfinished internal report, with no public code or claim of production deployment.\nEvidence: Official secondment record · Experience context\n\n\nEvidence-grounded question answering over clinical guidelines\nClinical questions make the source of an answer as important as its wording. In collaborative research at the University of Granada, I built and evaluated offline question-answering prototypes over official Spanish clinical practice guidelines. The first study retrieved guideline paragraphs about depression and attention-deficit/hyperactivity disorder and supplied them as context to several generative models; two medical experts assessed coherence, correctness, and evidence support. A follow-up study broadened the comparison to four guidelines and examined reliability and traceability with medical-expert evaluation. These papers report two related experiments, rather than one deployed system. They support claims about retrieval, constrained use of source passages, and offline human evaluation; they do not establish clinical safety, patient benefit, or use in care.\nEvidence: Mental-health QA paper · Four-guideline QA paper · Publication entries\n\n\nA typed tool layer for Spain’s public grants data\nSpain’s National Subsidies Database exposes valuable public information, but its APIs often require official catalogue identifiers rather than the names people naturally use. At LHF Labs, I implemented and extended a Model Context Protocol server prototype that maps readable descriptions to those identifiers, returns structured ambiguity or incompatibility errors, and normalizes results behind typed tool boundaries. The prototype also includes tests and opt-in audit traces designed to avoid retaining beneficiary names and identifiers in the relevant workflows. This separation matters: a language model can interpret a request, while deterministic resolution and API validation control what reaches the registry. The server does not include a user interface, deployment stack, built-in model router, or a system for deciding legal eligibility. I do not describe it as a deployed service.\nEvidence: Official SNPSAP API · Experience context\n\n\nMultilingual data, model adaptation, and evaluation\nModels and evaluations inherit the limits of their language resources. I conceived and implemented the processing software for ChatSubs, which extracts dialogues in Spanish, Catalan, Basque, and Galician from film subtitles; the released dataset supports reproducible study, while its paper documents limits introduced by subtitle formatting and translated language. ChatSubs later became one source in esCorpiusDialog, a separate, broader collection that also draws on books and online discussions. My other collaborative work asks different questions: I contributed to the design and interpretation of esCorpius-m, a multilingual web corpus, and developed data and evaluation methods for EsCorpiusBias, a contextual Spanish resource for studying racism and sexism detection. Earlier at the Barcelona Supercomputing Center, I worked on model adaptation and evaluation for low-resource multilingual machine translation. Together, these projects show how corpus decisions, model development, and evaluation inform one another without treating distinct resources as interchangeable.\nEvidence: ChatSubs paper · Code · Dataset · Related publications and datasets"
   },
   {
     "objectID": "publications.html",
     "href": "publications.html",
-    "title": "Publications",
+    "title": "Selected publications and outputs",
     "section": "",
-    "text": "This page lists selected research outputs related to NLP, dialogue systems, multilingual corpora, RAG, and language technology evaluation.\n\n\n\nChatSubs: dialogue resources derived from OpenSubtitles for Spanish and other languages. Link.\nesCorpiusDialog: large-scale Spanish and multilingual dialogue corpus construction.\nesCorpius-m: multilingual web corpus construction and processing. Link.\nEscorpiusBIAS: racism and sexism bias in Spanish dialogue. Link.\n\n\n\n\n\nRAG-based question answering over Spanish clinical practice guidelines. Link 1. Link 2.\n\n\n\n\n\nLLM-assisted bootstrapping of task-oriented dialogue systems. Link.\nSGD+ and Negotiation-SGD+ dialogue resources: expressive set-based dialogue state tracking and negotiation."
+    "text": "This is a selected record, organized around the questions behind the work. Google Scholar and ORCID provide broader publication indexes."
   },
   {
-    "objectID": "publications.html#selected-publications-and-research-outputs",
-    "href": "publications.html#selected-publications-and-research-outputs",
-    "title": "Publications",
-    "section": "",
-    "text": "This page lists selected research outputs related to NLP, dialogue systems, multilingual corpora, RAG, and language technology evaluation.\n\n\n\nChatSubs: dialogue resources derived from OpenSubtitles for Spanish and other languages. Link.\nesCorpiusDialog: large-scale Spanish and multilingual dialogue corpus construction.\nesCorpius-m: multilingual web corpus construction and processing. Link.\nEscorpiusBIAS: racism and sexism bias in Spanish dialogue. Link.\n\n\n\n\n\nRAG-based question answering over Spanish clinical practice guidelines. Link 1. Link 2.\n\n\n\n\n\nLLM-assisted bootstrapping of task-oriented dialogue systems. Link.\nSGD+ and Negotiation-SGD+ dialogue resources: expressive set-based dialogue state tracking and negotiation."
+    "objectID": "publications.html#published-papers",
+    "href": "publications.html#published-papers",
+    "title": "Selected publications and outputs",
+    "section": "Published papers",
+    "text": "Published papers\n\nConversational systems\nKsenia Kharitonova, David Pérez-Fernández, Zoraida Callejas, and David Griol. 2026. “Automating the Initial Development of Intent-Based Task-Oriented Dialog Systems Using Large Language Models: Experiences and Challenges.” Computers, Materials & Continua 87(2), 43.\nThe study asks how far language models can turn dialogue corpora into executable Rasa assistants, then measures what validation, scripted testing, and repair are still required. Publisher and DOI · Project and code\n\n\nClinical question answering\nKsenia Kharitonova, David Pérez-Fernández, Javier Gutiérrez-Hernando, Asier Gutiérrez-Fandiño, Zoraida Callejas, and David Griol. 2025. “Incorporating evidence into mental health Q&A: a novel method to use generative language models for validated clinical content extraction.” Behaviour & Information Technology 44(10), 2333–2350. First published online in 2024.\nThis proof of concept studies whether retrieved passages from Spanish clinical guidelines can ground answers about depression and attention-deficit/hyperactivity disorder, with two medical experts evaluating the outputs. Publisher and DOI · Project context\nKsenia Kharitonova, David Pérez-Fernández, Javier Gutiérrez-Hernando, Asier Gutiérrez-Fandiño, Zoraida Callejas, and David Griol. 2025. “Leveraging Retrieval-Augmented Generation for Reliable Medical Question Answering Using Large Language Models.” In Hybrid Artificial Intelligent Systems (HAIS 2024), Lecture Notes in Computer Science 14858 (LNAI), 141–153.\nThe follow-up compares question-answering approaches across four clinical guidelines and evaluates reliability and traceability with medical experts. Publisher and DOI · Project context\n\n\nMultilingual data and evaluation\nKsenia Kharitonova, David Pérez-Fernández, Javier Gutiérrez-Hernando, Asier Gutiérrez-Fandiño, Zoraida Callejas, and David Griol. 2025. “EsCorpiusBias: The Contextual Annotation and Transformer-Based Detection of Racism and Sexism in Spanish Dialogue.” Future Internet 17(8), 340.\nThe paper introduces context-aware Spanish dialogue resources and evaluates transformer classifiers, including the continuing difficulty of implicit bias. Publisher and DOI · Dataset\nKsenia Kharitonova, Zoraida Callejas, David Pérez-Fernández, Asier Gutiérrez-Fandiño, and David Griol. 2023. “ChatSubs: A dataset of dialogues in Spanish, Catalan, Basque and Galician extracted from movie subtitles for developing advanced conversational models.” Data in Brief 50, 109565.\nThe paper documents a reproducible pipeline and released resource for extracting multilingual dialogue from subtitles, together with the source’s structural and linguistic limitations. Publisher and DOI · Code · Dataset · Project context\nAsier Gutiérrez-Fandiño, David Pérez-Fernández, Jordi Armengol-Estapé, David Griol, Ksenia Kharitonova, and Zoraida Callejas. 2023. “esCorpius-m: A Massive Multilingual Crawling Corpus with a Focus on Spanish.” Applied Sciences 13(22), 12155.\nThe work presents a multilingual web corpus and its collection and filtering methodology; my contribution was to its conception and the interpretation and presentation of the research. Publisher and DOI · Dataset\nMarta R. Costa-jussà, Carlos Escolano, Christine Basta, Javier Ferrando, Roser Batlle, and Ksenia Kharitonova. 2022. “Interpreting Gender Bias in Neural Machine Translation: Multilingual Architecture Matters.” Proceedings of the AAAI Conference on Artificial Intelligence 36(11), 11855–11863.\nThe study compares multilingual translation architectures and uses embedding- and attention-based analyses to examine how gender bias appears in their representations. Publisher and DOI\nKsenia Kharitonova, Ona de Gibert Bonet, Jordi Armengol-Estapé, Mar Rodriguez i Alvarez, and Maite Melero. 2021. “Transfer Learning with Shallow Decoders: BSC at WMT2021’s Multilingual Low-Resource Translation for Indo-European Languages Shared Task.” In Proceedings of the Sixth Conference on Machine Translation, 362–367.\nThe shared-task system transferred an XLM-R encoder into machine-translation models with shallow decoders for Catalan, Italian, Occitan, and Romanian. Paper"
+  },
+  {
+    "objectID": "publications.html#released-datasets",
+    "href": "publications.html#released-datasets",
+    "title": "Selected publications and outputs",
+    "section": "Released datasets",
+    "text": "Released datasets\n\n“esCorpiusDialog: A Large-Scale Multilingual Dialogue Dataset in Spanish, Catalan, Basque, and Galician,” version 1.2. Ksenia Kharitonova, David Pérez-Fernández, Javier Gutiérrez-Hernando, Asier Gutiérrez-Fandiño, Zoraida Callejas, and David Griol. 2026. A multi-source collection whose forum components are released as metadata for rehydration rather than redistributed text. Dataset and DOI\n“EsCorpiusBias: Contextual Annotation and Transformer-Based Detection of Racism and Sexism in Spanish Dialogues,” version 2. Ksenia Kharitonova, David Pérez-Fernández, Javier Gutiérrez-Hernando, Asier Gutiérrez-Fandiño, Zoraida Callejas, and David Griol. 2025. The contextual Spanish dialogue datasets associated with the Future Internet paper above. Dataset and DOI\n“ChatSubs: A dataset of movie dialogues in Spanish, Catalan, Basque and Galician,” version 1.1. Ksenia Kharitonova, Zoraida Callejas, David Pérez-Fernández, Asier Gutiérrez-Fandiño, and David Griol. 2023. The subtitle-derived resource associated with the Data in Brief paper above. Dataset and DOI · Code"
   },
   {
     "objectID": "cv.html",
     "href": "cv.html",
-    "title": "CV",
+    "title": "Experience & CV",
     "section": "",
-    "text": "Download CV"
+    "text": "Download the PDF CV\nMy work has developed through several distinct stages. Economics and mathematics provided the quantitative foundation; finance and consulting added experience framing analysis around practical decisions. I later studied artificial intelligence and moved into multilingual NLP, first in language-technology engineering and then in overlapping academic research and applied industry roles. That path now shapes how I approach conversational systems: as both research objects and working software that must be tested against data, constraints, and source evidence."
   },
   {
-    "objectID": "cv.html#cv",
-    "href": "cv.html#cv",
-    "title": "CV",
-    "section": "",
-    "text": "Download CV"
+    "objectID": "cv.html#current-appointments",
+    "href": "cv.html#current-appointments",
+    "title": "Experience & CV",
+    "section": "Current appointments",
+    "text": "Current appointments\nUniversity of Granada — AI Researcher — February 2023–present\nResearch on task-oriented conversational systems, evidence-grounded question answering, structured dialogue, and language-resource evaluation. I completed my PhD cum laude at the University of Granada in 2026 with a thesis on hybrid task-oriented conversational systems.\nLHF Labs — Senior Data Scientist — October 2022–April 2024; October 2025–present\nApplied NLP engineering across conversational access to public information, retrieval-based question answering, multilingual data, and model evaluation. This appointment overlaps with my university research rather than following it as a separate career stage."
   },
   {
-    "objectID": "cv.html#profile",
-    "href": "cv.html#profile",
-    "title": "CV",
-    "section": "Profile",
-    "text": "Profile\nAI researcher and NLP engineer with a PhD in Artificial Intelligence. Specialized in large language models, dialogue systems, RAG, multilingual corpora, synthetic dialogue generation, and evaluation of language technologies."
+    "objectID": "cv.html#earlier-nlp-experience",
+    "href": "cv.html#earlier-nlp-experience",
+    "title": "Experience & CV",
+    "section": "Earlier NLP experience",
+    "text": "Earlier NLP experience\nRWTH Aachen University and AppTek — PhD research secondment — October–December 2025\nI designed and tested an LLM-assisted workflow for turning dialogue material into executable flows in an underdocumented proprietary framework. The work combined constrained artifact generation, platform validation, targeted repair, and scripted behavioural testing, first on MultiWOZ and then on approved internal material. It produced research prototypes rather than a deployed system; the code, data, and unfinished report are not public. Read the method-level project account.\nBarcelona Supercomputing Center — Research Language Engineer — April 2021–October 2022\nMultilingual and low-resource machine translation, transfer learning, model training, and evaluation for Catalan and other European languages.\nEmma Learning — Data Scientist and NLP Specialist — April 2018–April 2019\nNLP methods for analysing the difficulty and grammatical structure of English-learning material."
   },
   {
-    "objectID": "cv.html#core-areas",
-    "href": "cv.html#core-areas",
-    "title": "CV",
-    "section": "Core areas",
-    "text": "Core areas\n\nNatural language processing\nLarge language models\nRetrieval-augmented generation\nDialogue systems\nMultilingual corpora\nSynthetic data generation\nEvaluation of LLM and RAG systems\nPublic-sector AI prototypes\nMLOps for applied AI systems"
+    "objectID": "cv.html#earlier-finance-and-consulting-experience",
+    "href": "cv.html#earlier-finance-and-consulting-experience",
+    "title": "Experience & CV",
+    "section": "Earlier finance and consulting experience",
+    "text": "Earlier finance and consulting experience\nFinance and consulting — quantitative and advisory roles in Russia and Europe — before 2018\nBefore moving into NLP, I worked in finance and consulting on quantitative and investment analysis, structured comparisons, and decision support. This experience taught me to frame technical analysis around the decision it needs to inform. My LinkedIn profile contains the role-by-role employment record."
   },
   {
-    "objectID": "cv.html#links",
-    "href": "cv.html#links",
-    "title": "CV",
-    "section": "Links",
-    "text": "Links\n\nGitHub\nLinkedIn"
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "Experience & CV",
+    "section": "Education",
+    "text": "Education\nPhD, cum laude, University of Granada, 2026. Research focus: hybrid task-oriented conversational systems combining language models with explicit structure and control.\nMaster’s degree in Artificial Intelligence, Universitat Politècnica de Catalunya, 2021. Thesis on using linguistic knowledge to address gender bias in neural machine translation.\nSpecialist degree in Economics and Mathematics, Perm State University, 2007. Quantitative training in economics, mathematics, and multilevel optimization."
+  },
+  {
+    "objectID": "cv.html#research-record-and-contact",
+    "href": "cv.html#research-record-and-contact",
+    "title": "Experience & CV",
+    "section": "Research record and contact",
+    "text": "Research record and contact\nSee selected work for project evidence and publications and outputs for papers, code, and datasets. For the broader record, visit Google Scholar or ORCID. The best professional contact route is LinkedIn."
   }
 ]

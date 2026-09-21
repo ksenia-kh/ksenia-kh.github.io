@@ -5,17 +5,17 @@ project:
 website:
   title: "Ksenia Kharitonova"
   site-url: "https://ksenia-kh.github.io"
-  description: "Personal landing page of Ksenia Kharitonova, AI researcher and NLP engineer."
+  description: "Ksenia Kharitonova is an AI researcher and NLP engineer building and evaluating language systems for evidence-grounded answers and structured tasks."
   navbar:
     title: "Ksenia Kharitonova"
     left:
       - text: "Home"
         href: index.qmd
-      - text: "Projects"
+      - text: "Selected work"
         href: projects.qmd
       - text: "Publications"
         href: publications.qmd
-      - text: "CV"
+      - text: "Experience & CV"
         href: cv.qmd
     right:
       - icon: github

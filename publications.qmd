@@ -1,23 +1,52 @@
 ---
-title: "Publications"
+title: "Selected publications and outputs"
+description: "Selected papers, datasets, and research code by Ksenia Kharitonova in conversational AI, grounded question answering, and multilingual NLP."
 ---
 
-## Selected publications and research outputs
+This is a selected record, organized around the questions behind the work. [Google Scholar](https://scholar.google.com/citations?hl=en&user=kI1i1u0AAAAJ) and [ORCID](https://orcid.org/0000-0002-9139-2622) provide broader publication indexes.
 
-This page lists selected research outputs related to NLP, dialogue systems, multilingual corpora, RAG, and language technology evaluation.
+## Published papers
 
-### Dialogue and multilingual corpora
+### Conversational systems {#logs2chatbot-publication}
 
-- ChatSubs: dialogue resources derived from OpenSubtitles for Spanish and other languages. [Link](https://www.sciencedirect.com/science/article/pii/S2352340923006650).
-- esCorpiusDialog: large-scale Spanish and multilingual dialogue corpus construction.
-- esCorpius-m: multilingual web corpus construction and processing. [Link](https://www.mdpi.com/2076-3417/13/22/12155).
-- EscorpiusBIAS: racism and sexism bias in Spanish dialogue. [Link](https://www.mdpi.com/1999-5903/17/8/340).
+Ksenia Kharitonova, David Pérez-Fernández, Zoraida Callejas, and David Griol. 2026. **“Automating the Initial Development of Intent-Based Task-Oriented Dialog Systems Using Large Language Models: Experiences and Challenges.”** *Computers, Materials & Continua* 87(2), 43.
 
-### Retrieval-augmented generation and question answering
+The study asks how far language models can turn dialogue corpora into executable Rasa assistants, then measures what validation, scripted testing, and repair are still required. [Publisher and DOI](https://doi.org/10.32604/cmc.2026.075777) · [Project and code](projects.qmd#logs2chatbot)
 
-- RAG-based question answering over Spanish clinical practice guidelines. [Link 1](https://www.tandfonline.com/doi/full/10.1080/0144929X.2024.2321959). [Link 2](https://link.springer.com/chapter/10.1007/978-3-031-74186-9_12).
+### Clinical question answering {#clinical-qa-publications}
 
-### Dialogue-system bootstrapping and evaluation
+Ksenia Kharitonova, David Pérez-Fernández, Javier Gutiérrez-Hernando, Asier Gutiérrez-Fandiño, Zoraida Callejas, and David Griol. 2025. **“Incorporating evidence into mental health Q&A: a novel method to use generative language models for validated clinical content extraction.”** *Behaviour & Information Technology* 44(10), 2333–2350. First published online in 2024.
 
-- LLM-assisted bootstrapping of task-oriented dialogue systems. [Link](https://www.techscience.com/cmc/v87n2/66635).
-- SGD+ and Negotiation-SGD+ dialogue resources: expressive set-based dialogue state tracking and negotiation.
+This proof of concept studies whether retrieved passages from Spanish clinical guidelines can ground answers about depression and attention-deficit/hyperactivity disorder, with two medical experts evaluating the outputs. [Publisher and DOI](https://doi.org/10.1080/0144929X.2024.2321959) · [Project context](projects.qmd#evidence-grounded-qa)
+
+Ksenia Kharitonova, David Pérez-Fernández, Javier Gutiérrez-Hernando, Asier Gutiérrez-Fandiño, Zoraida Callejas, and David Griol. 2025. **“Leveraging Retrieval-Augmented Generation for Reliable Medical Question Answering Using Large Language Models.”** In *Hybrid Artificial Intelligent Systems (HAIS 2024)*, Lecture Notes in Computer Science 14858 (LNAI), 141–153.
+
+The follow-up compares question-answering approaches across four clinical guidelines and evaluates reliability and traceability with medical experts. [Publisher and DOI](https://doi.org/10.1007/978-3-031-74186-9_12) · [Project context](projects.qmd#evidence-grounded-qa)
+
+### Multilingual data and evaluation {#multilingual-publications}
+
+Ksenia Kharitonova, David Pérez-Fernández, Javier Gutiérrez-Hernando, Asier Gutiérrez-Fandiño, Zoraida Callejas, and David Griol. 2025. **“EsCorpiusBias: The Contextual Annotation and Transformer-Based Detection of Racism and Sexism in Spanish Dialogue.”** *Future Internet* 17(8), 340.
+
+The paper introduces context-aware Spanish dialogue resources and evaluates transformer classifiers, including the continuing difficulty of implicit bias. [Publisher and DOI](https://doi.org/10.3390/fi17080340) · [Dataset](https://doi.org/10.5281/zenodo.16529721)
+
+Ksenia Kharitonova, Zoraida Callejas, David Pérez-Fernández, Asier Gutiérrez-Fandiño, and David Griol. 2023. **“ChatSubs: A dataset of dialogues in Spanish, Catalan, Basque and Galician extracted from movie subtitles for developing advanced conversational models.”** *Data in Brief* 50, 109565.
+
+The paper documents a reproducible pipeline and released resource for extracting multilingual dialogue from subtitles, together with the source's structural and linguistic limitations. [Publisher and DOI](https://doi.org/10.1016/j.dib.2023.109565) · [Code](https://github.com/conversa-ai/ChatSubs) · [Dataset](https://doi.org/10.5281/zenodo.8220853) · [Project context](projects.qmd#multilingual-data)
+
+Asier Gutiérrez-Fandiño, David Pérez-Fernández, Jordi Armengol-Estapé, David Griol, Ksenia Kharitonova, and Zoraida Callejas. 2023. **“esCorpius-m: A Massive Multilingual Crawling Corpus with a Focus on Spanish.”** *Applied Sciences* 13(22), 12155.
+
+The work presents a multilingual web corpus and its collection and filtering methodology; my contribution was to its conception and the interpretation and presentation of the research. [Publisher and DOI](https://doi.org/10.3390/app132212155) · [Dataset](https://huggingface.co/datasets/LHF/escorpius-m)
+
+Marta R. Costa-jussà, Carlos Escolano, Christine Basta, Javier Ferrando, Roser Batlle, and Ksenia Kharitonova. 2022. **“Interpreting Gender Bias in Neural Machine Translation: Multilingual Architecture Matters.”** *Proceedings of the AAAI Conference on Artificial Intelligence* 36(11), 11855–11863.
+
+The study compares multilingual translation architectures and uses embedding- and attention-based analyses to examine how gender bias appears in their representations. [Publisher and DOI](https://doi.org/10.1609/aaai.v36i11.21442)
+
+Ksenia Kharitonova, Ona de Gibert Bonet, Jordi Armengol-Estapé, Mar Rodriguez i Alvarez, and Maite Melero. 2021. **“Transfer Learning with Shallow Decoders: BSC at WMT2021’s Multilingual Low-Resource Translation for Indo-European Languages Shared Task.”** In *Proceedings of the Sixth Conference on Machine Translation*, 362–367.
+
+The shared-task system transferred an XLM-R encoder into machine-translation models with shallow decoders for Catalan, Italian, Occitan, and Romanian. [Paper](https://aclanthology.org/2021.wmt-1.43/)
+
+## Released datasets
+
+- **“esCorpiusDialog: A Large-Scale Multilingual Dialogue Dataset in Spanish, Catalan, Basque, and Galician,” version 1.2.** Ksenia Kharitonova, David Pérez-Fernández, Javier Gutiérrez-Hernando, Asier Gutiérrez-Fandiño, Zoraida Callejas, and David Griol. 2026. A multi-source collection whose forum components are released as metadata for rehydration rather than redistributed text. [Dataset and DOI](https://doi.org/10.5281/zenodo.18466512)
+- **“EsCorpiusBias: Contextual Annotation and Transformer-Based Detection of Racism and Sexism in Spanish Dialogues,” version 2.** Ksenia Kharitonova, David Pérez-Fernández, Javier Gutiérrez-Hernando, Asier Gutiérrez-Fandiño, Zoraida Callejas, and David Griol. 2025. The contextual Spanish dialogue datasets associated with the *Future Internet* paper above. [Dataset and DOI](https://doi.org/10.5281/zenodo.16529721)
+- **“ChatSubs: A dataset of movie dialogues in Spanish, Catalan, Basque and Galician,” version 1.1.** Ksenia Kharitonova, Zoraida Callejas, David Pérez-Fernández, Asier Gutiérrez-Fandiño, and David Griol. 2023. The subtitle-derived resource associated with the *Data in Brief* paper above. [Dataset and DOI](https://doi.org/10.5281/zenodo.8220853) · [Code](https://github.com/conversa-ai/ChatSubs)

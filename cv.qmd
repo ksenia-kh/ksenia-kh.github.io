@@ -1,28 +1,50 @@
 ---
-title: "CV"
+title: "Experience & CV"
+description: "Career and education summary for Ksenia Kharitonova, AI researcher and NLP engineer."
 ---
 
-## CV
+[Download the PDF CV](files/Ksenia_Kharitonova_CV.pdf){.btn .btn-primary}
 
-[Download CV](files/Ksenia_Kharitonova_CV.pdf)
+My work has developed through several distinct stages. Economics and mathematics provided the quantitative foundation; finance and consulting added experience framing analysis around practical decisions. I later studied artificial intelligence and moved into multilingual NLP, first in language-technology engineering and then in overlapping academic research and applied industry roles. That path now shapes how I approach conversational systems: as both research objects and working software that must be tested against data, constraints, and source evidence.
 
-## Profile
+## Current appointments
 
-AI researcher and NLP engineer with a PhD in Artificial Intelligence. Specialized in large language models, dialogue systems, RAG, multilingual corpora, synthetic dialogue generation, and evaluation of language technologies.
+**University of Granada — AI Researcher** — *February 2023–present*
 
-## Core areas
+Research on task-oriented conversational systems, evidence-grounded question answering, structured dialogue, and language-resource evaluation. I [completed my PhD cum laude at the University of Granada in 2026](https://lsi.ugr.es/investigacion/tesis) with a thesis on hybrid task-oriented conversational systems.
 
-- Natural language processing
-- Large language models
-- Retrieval-augmented generation
-- Dialogue systems
-- Multilingual corpora
-- Synthetic data generation
-- Evaluation of LLM and RAG systems
-- Public-sector AI prototypes
-- MLOps for applied AI systems
+**LHF Labs — Senior Data Scientist** — *October 2022–April 2024; October 2025–present*
 
-## Links
+Applied NLP engineering across conversational access to public information, retrieval-based question answering, multilingual data, and model evaluation. This appointment overlaps with my university research rather than following it as a separate career stage.
 
-- [GitHub](https://github.com/ksenia-kh)
-- [LinkedIn](https://www.linkedin.com/in/ksenia-kharitonova-5680609/)
+## Earlier NLP experience
+
+**RWTH Aachen University and AppTek — PhD research secondment** — *October–December 2025*
+
+I designed and tested an LLM-assisted workflow for turning dialogue material into executable flows in an underdocumented proprietary framework. The work combined constrained artifact generation, platform validation, targeted repair, and scripted behavioural testing, first on MultiWOZ and then on approved internal material. It produced research prototypes rather than a deployed system; the code, data, and unfinished report are not public. [Read the method-level project account.](projects.qmd#proprietary-dialogue-secondment)
+
+**Barcelona Supercomputing Center — Research Language Engineer** — *April 2021–October 2022*
+
+Multilingual and low-resource machine translation, transfer learning, model training, and evaluation for Catalan and other European languages.
+
+**Emma Learning — Data Scientist and NLP Specialist** — *April 2018–April 2019*
+
+NLP methods for analysing the difficulty and grammatical structure of English-learning material.
+
+## Earlier finance and consulting experience
+
+**Finance and consulting — quantitative and advisory roles in Russia and Europe** — *before 2018*
+
+Before moving into NLP, I worked in finance and consulting on quantitative and investment analysis, structured comparisons, and decision support. This experience taught me to frame technical analysis around the decision it needs to inform. My [LinkedIn profile](https://www.linkedin.com/in/ksenia-kharitonova-5680609/) contains the role-by-role employment record.
+
+## Education
+
+**PhD, cum laude, University of Granada, 2026.** Research focus: hybrid task-oriented conversational systems combining language models with explicit structure and control.
+
+**Master's degree in Artificial Intelligence, Universitat Politècnica de Catalunya, 2021.** Thesis on using linguistic knowledge to address gender bias in neural machine translation.
+
+**Specialist degree in Economics and Mathematics, Perm State University, 2007.** Quantitative training in economics, mathematics, and multilevel optimization.
+
+## Research record and contact
+
+See [selected work](projects.qmd) for project evidence and [publications and outputs](publications.qmd) for papers, code, and datasets. For the broader record, visit [Google Scholar](https://scholar.google.com/citations?hl=en&user=kI1i1u0AAAAJ) or [ORCID](https://orcid.org/0000-0002-9139-2622). The best professional contact route is [LinkedIn](https://www.linkedin.com/in/ksenia-kharitonova-5680609/).

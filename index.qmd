@@ -1,60 +1,43 @@
 ---
 title: "Ksenia Kharitonova"
+description: "AI researcher and NLP engineer building and evaluating language systems for evidence-grounded answers and structured tasks."
 ---
 
 ::: {.hero}
 
-# Ksenia Kharitonova
+**AI researcher and NLP engineer**
 
-**AI Researcher | NLP Engineer | PhD in Artificial Intelligence**
+I build and evaluate language systems that help people find information and complete structured tasks. My work combines large language models with retrieval, structured dialogue, tool and API integration, and careful evaluation. I focus on what happens when a system has to follow constraints or support an answer with evidence.
 
-I work on natural language processing, large language models, retrieval-augmented generation, dialogue systems, multilingual corpora, and evaluation of language technologies.
+I hold a [research appointment at the University of Granada](https://www.ugr.es/personal/ksenia-kharitonova-2) and work concurrently as a [Senior Data Scientist at LHF Labs](https://www.lhf.ai/en/about-us/). I [completed my PhD cum laude at the University of Granada in 2026](https://lsi.ugr.es/investigacion/tesis), where I studied hybrid approaches to task-oriented conversational systems.
 
-My background combines academic AI research, applied NLP engineering, public-sector AI prototypes, and earlier experience in finance, investment analysis, and consulting.
-
-[GitHub](https://github.com/ksenia-kh){.btn .btn-primary}
-[LinkedIn](https://www.linkedin.com/in/ksenia-kharitonova-5680609/){.btn .btn-secondary}
+[Selected work](projects.qmd){.btn .btn-primary}
+[Experience & CV](cv.qmd){.btn .btn-secondary}
 
 :::
 
-## About
+## How my work connects
 
-I am an AI researcher and NLP engineer with a PhD in Artificial Intelligence. My work focuses on practical and research-oriented NLP systems, including dialogue systems, RAG pipelines, multilingual corpora, LLM-assisted data generation, evaluation of conversational systems, and responsible deployment of language technologies.
+A language system needs more than a model response. Language resources provide material for training and analysis; retrieval brings external evidence into an answer; dialogue state, schemas, and tools represent the task a user is trying to complete; and evaluation tests whether the system behaves as intended. My projects use different architectures, but they share that practical concern: making the system's sources, constraints, and failures inspectable.
 
-I have worked across academic research, applied AI prototypes, and data-intensive NLP projects. My previous professional background in economics, mathematics, investment banking, private equity, and consulting gives me a strong profile for AI work involving economic data, financial data, public-sector systems, and decision-support applications.
+My route into this work was cumulative rather than planned from the start. Economics and mathematics gave me a quantitative foundation, and earlier work in finance and consulting made practical decision-making part of how I frame problems. I later moved into artificial intelligence through a master's degree, multilingual language technology at the Barcelona Supercomputing Center, and then concurrent research and engineering roles. Work on resources such as [ChatSubs](projects.qmd#multilingual-data) and on low-resource machine translation still informs how I think about the data beneath current conversational systems.
 
-## Research and engineering interests
+## Three examples
 
-- Large language models and evaluation
-- Retrieval-augmented generation
-- Dialogue systems and task-oriented assistants
-- Multilingual and low-resource NLP
-- Synthetic dialogue generation
-- Information extraction and corpus construction
-- AI systems for public administration and decision support
-- MLOps for LLM and RAG systems
+### Turning dialogue logs into testable assistants
 
-## Selected work
+Raw dialogue logs do not directly define a working task-oriented assistant. For [Logs2Chatbot](projects.qmd#logs2chatbot), I helped design and implement a public workflow that generates Rasa projects, validates the resulting artifacts, runs scripted conversations, and repairs recurring failures; the accompanying paper reports where this process worked and where targeted correction remained necessary.
 
-### Dialogue systems and negotiation datasets
+### Answering from clinical evidence
 
-I work on task-oriented dialogue systems, including LLM-assisted generation and evaluation of negotiation-style dialogues with constraints over time, location, services, and user preferences.
+A fluent answer is not enough when a reader needs to know what supports it. In [two research studies on clinical question answering](projects.qmd#evidence-grounded-qa), I built and evaluated offline prototypes that retrieved passages from Spanish clinical practice guidelines and used them as context for generated answers, with medical experts assessing answer quality and evidence support.
 
-### Clinical and public-sector RAG
+### Connecting conversation to public data
 
-I have developed and evaluated RAG-based question-answering systems over Spanish clinical practice guidelines and public-sector administrative information.
+Public registries often expect catalogue identifiers while people ask with place names, programme names, or incomplete descriptions. I implemented and extended a [BDNS MCP server prototype](projects.qmd#bdns-mcp) that resolves readable inputs against official catalogues, rejects ambiguous combinations, and exposes typed access to Spain's grants data while keeping the server boundary explicit.
 
-### Multilingual corpora
+## Get in touch
 
-I have contributed to the construction and evaluation of large-scale multilingual dialogue and web corpora, with attention to Spanish and other languages of Spain.
+I welcome conversations about applied research, conversational systems, and NLP engineering. The best professional contact route is [LinkedIn](https://www.linkedin.com/in/ksenia-kharitonova-5680609/).
 
-### LLM-assisted bootstrapping of assistants
-
-I have worked on using LLMs to bootstrap structured assistant flows from raw dialogue data and domain-specific interaction patterns.
-
-## Contact
-
-The best way to contact me professionally is through LinkedIn or GitHub.
-
-- GitHub: [github.com/ksenia-kh](https://github.com/ksenia-kh)
-- LinkedIn: [linkedin.com/in/ksenia-kharitonova-5680609](https://www.linkedin.com/in/ksenia-kharitonova-5680609/)
+[Google Scholar](https://scholar.google.com/citations?hl=en&user=kI1i1u0AAAAJ) · [ORCID](https://orcid.org/0000-0002-9139-2622) · [GitHub](https://github.com/ksenia-kh) · [LinkedIn](https://www.linkedin.com/in/ksenia-kharitonova-5680609/)
