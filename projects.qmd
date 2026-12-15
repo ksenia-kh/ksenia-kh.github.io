@@ -5,6 +5,22 @@ description: "Selected projects in LLM-assisted development, conversational AI, 
 
 My work connects applied NLP research with the engineering needed to test an idea in practice. These projects span generating executable assistants, evaluating answers against source evidence, tracking changing user requirements, and building multilingual datasets. Across them, I contribute to problem formulation, data preparation, implementation, evaluation, and analysis of where systems fail.
 
+### esCorpiusDialog — reconstructing conversations in four languages {#escorpiusdialog}
+
+Where does one conversation end and the next begin? We used pauses and punctuation to infer boundaries in subtitles. In forums, we followed each branch of replies, counting a shared comment once per path. In our manual pilot, all 100 selected records preserved turn order. Annotators judged the dialogue boundaries correct in 83 cases, incorrect in 10, and uncertain in 7.
+
+I contributed to the methodology, investigation, and formal analysis. David Pérez-Fernández and I wrote the first draft of the *Scientific Data* paper.
+
+Spanish accounts for 99.11% of the 30.3 million reconstructed dialogue records. The Basque (115,796), Catalan (92,009), and Galician (63,098) subsets come almost entirely from subtitles.
+
+We ran automatic checks on language labels and formatting. In separate experiments, we fine-tuned Llama 3.1 8B and Llama 3.2 3B on selected subsets. Spanish MT-Eval scores varied by model, task, and data source.
+
+::: {#escorpiusdialog-access}
+The release includes text for 12,865 dialogues from 95 Project Gutenberg books in the US public domain. For OpenSubtitles, Usenet, and forums, we share identifiers and structural metadata only. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) covers our original metadata and any compilation or database rights we hold. Rehydration depends on source availability. Each source’s terms and applicable law govern access to and reuse of its text.
+:::
+
+[Scientific Data article](https://doi.org/10.1038/s41597-026-09099-7) · [Zenodo dataset (v1.3)](https://doi.org/10.5281/zenodo.23773748) · [Processing code](https://github.com/conversa-ai) · [Publication entry](publications.qmd#escorpiusdialog-publication)
+
 ### From dialogue logs to executable task-oriented systems {#logs2chatbot}
 
 Can large language models turn examples of conversations into a working assistant? In a University of Granada research team, I co-designed and implemented Logs2Chatbot, a workflow that used four LLM families to generate eight single-domain Rasa projects from English and French dialogue corpora. My contributions covered software development, data preparation, validation, and experimental evaluation.
@@ -59,7 +75,7 @@ The work tests LLM-based state reconstruction and decision-making against determ
 
 My work on multilingual resources provides the data and evaluation foundation for my later research on conversational systems. I conceived and implemented the processing software for ChatSubs, which extracts dialogues in Spanish, Catalan, Basque, and Galician from film subtitles. The released dataset and accompanying paper document both its potential uses and the limitations introduced by subtitle structure and translated language.
 
-ChatSubs later became one source for esCorpiusDialog, a broader conversational collection that also draws on books and online discussions. In related collaborative work, I contributed to the design and interpretation of the multilingual web corpus esCorpius-m and developed data and evaluation methods for EsCorpiusBias, a contextual Spanish resource for studying racism and sexism detection.
+ChatSubs later became one of the sources for [esCorpiusDialog](#escorpiusdialog). In related collaborative work, I contributed to the design and interpretation of the multilingual web corpus esCorpius-m and developed data and evaluation methods for EsCorpiusBias, a contextual Spanish resource for studying racism and sexism detection.
 
 Earlier, at the Barcelona Supercomputing Center, I worked on model adaptation and evaluation for low-resource multilingual machine translation. These projects inform how I design datasets, assess model behaviour across languages, and interpret the limits of an experimental result.
 

@@ -25,6 +25,12 @@ The follow-up compares question-answering approaches across four clinical guidel
 
 ### Multilingual data and evaluation {#multilingual-publications}
 
+::: {#escorpiusdialog-publication}
+Ksenia Kharitonova, David Pérez-Fernández, Javier Gutiérrez-Hernando, Asier Gutiérrez-Fandiño, Zoraida Callejas, and David Griol. 2026. **“A large-scale multilingual dialogue dataset in Spanish, Catalan, Basque and Galician for conversational research.”** *Scientific Data*, Data Descriptor. Accepted 10 December 2026 and published online 14 December 2026.
+
+The paper describes how we reconstructed conversations for [esCorpiusDialog](projects.qmd#escorpiusdialog) from subtitles, online forums, Usenet newsgroups, and books. A manual pilot assessed dialogue quality separately from the accuracy of the reconstruction. [Article DOI](https://doi.org/10.1038/s41597-026-09099-7) · [Dataset DOI (v1.3)](https://doi.org/10.5281/zenodo.23773748)
+:::
+
 Ksenia Kharitonova, David Pérez-Fernández, Javier Gutiérrez-Hernando, Asier Gutiérrez-Fandiño, Zoraida Callejas, and David Griol. 2025. **“EsCorpiusBias: The Contextual Annotation and Transformer-Based Detection of Racism and Sexism in Spanish Dialogue.”** *Future Internet* 17(8), 340.
 
 The paper introduces context-aware Spanish dialogue resources and evaluates transformer classifiers, including the continuing difficulty of implicit bias. [Publisher and DOI](https://doi.org/10.3390/fi17080340) · [Dataset](https://doi.org/10.5281/zenodo.16529721)
@@ -47,6 +53,6 @@ The shared-task system transferred an XLM-R encoder into machine-translation mod
 
 ## Released datasets
 
-- **“esCorpiusDialog: A Large-Scale Multilingual Dialogue Dataset in Spanish, Catalan, Basque, and Galician,” version 1.2.** Ksenia Kharitonova, David Pérez-Fernández, Javier Gutiérrez-Hernando, Asier Gutiérrez-Fandiño, Zoraida Callejas, and David Griol. 2026. A multi-source collection whose forum components are released as metadata for rehydration rather than redistributed text. [Dataset and DOI](https://doi.org/10.5281/zenodo.18466512)
+- **“esCorpiusDialog: A Large-Scale Multilingual Dialogue Dataset in Spanish, Catalan, Basque, and Galician,” version 1.3.** Ksenia Kharitonova, David Pérez-Fernández, Javier Gutiérrez-Hernando, Asier Gutiérrez-Fandiño, Zoraida Callejas, and David Griol. 2026. Zenodo. The release represents 30,314,428 reconstructed dialogue records and 129,164,022 turn occurrences. Only the 12,865 Project Gutenberg dialogues include text. [Dataset DOI](https://doi.org/10.5281/zenodo.23773748) · [Data Descriptor](#escorpiusdialog-publication) · [Access and reuse](projects.qmd#escorpiusdialog-access)
 - **“EsCorpiusBias: Contextual Annotation and Transformer-Based Detection of Racism and Sexism in Spanish Dialogues,” version 2.** Ksenia Kharitonova, David Pérez-Fernández, Javier Gutiérrez-Hernando, Asier Gutiérrez-Fandiño, Zoraida Callejas, and David Griol. 2025. The contextual Spanish dialogue datasets associated with the *Future Internet* paper above. [Dataset and DOI](https://doi.org/10.5281/zenodo.16529721)
 - **“ChatSubs: A dataset of movie dialogues in Spanish, Catalan, Basque and Galician,” version 1.1.** Ksenia Kharitonova, Zoraida Callejas, David Pérez-Fernández, Asier Gutiérrez-Fandiño, and David Griol. 2023. The subtitle-derived resource associated with the *Data in Brief* paper above. [Dataset and DOI](https://doi.org/10.5281/zenodo.8220853) · [Code](https://github.com/conversa-ai/ChatSubs)
