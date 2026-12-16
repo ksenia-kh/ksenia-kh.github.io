@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="AI researcher and NLP engineer building and evaluating language systems for evidence-grounded answers and structured tasks.">
+<meta name="description" content="AI researcher and NLP engineer · PhD in Artificial Intelligence · Barcelona, Spain">
 
 <title>Ksenia Kharitonova</title>
 <style>
@@ -142,7 +142,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    AI researcher and NLP engineer building and evaluating language systems for evidence-grounded answers and structured tasks.
+    AI researcher and NLP engineer · PhD in Artificial Intelligence · Barcelona, Spain
   </div>
 </div>
 
@@ -160,35 +160,26 @@ ul.task-list li input[type="checkbox"] {
 
 
 <div class="hero">
-<p><strong>AI researcher and NLP engineer</strong></p>
-<p>I build and evaluate language systems that help people find information and complete structured tasks. My work combines large language models with retrieval, structured dialogue, tool and API integration, and careful evaluation. I focus on what happens when a system has to follow constraints or support an answer with evidence.</p>
-<p>I hold a <a href="https://www.ugr.es/personal/ksenia-kharitonova-2">researcher position at the University of Granada</a> and work concurrently as a <a href="https://www.lhf.ai/en/about-us/">Senior Data Scientist at LHF Labs</a>. I <a href="https://lsi.ugr.es/investigacion/tesis">completed my PhD cum laude at the University of Granada in 2026</a>, where I studied hybrid approaches to task-oriented conversational systems.</p>
-<p><a href="./projects.html" class="btn btn-primary">Selected work</a> <a href="./cv.html" class="btn btn-secondary">Experience &amp; CV</a></p>
+<p>I work on multilingual NLP and conversational AI. I am particularly interested in how we can tell whether a system has understood a request and carried it out correctly.</p>
+<p>One of my favourite moments in a research project is when my colleagues and I have formulated the question precisely enough for me to sit down and write the code for the first experiment.</p>
+<p>I welcome conversations about <strong>Applied Scientist, Research Scientist and Research Engineer</strong> roles in NLP. I am also interested in senior NLP or LLM engineering positions where I can design experiments and use the results to shape the system. I am open to remote work from Spain or hybrid work in Barcelona.</p>
+<p><a href="./projects.html" class="btn btn-primary">Selected work</a> <a href="./cv.html" class="btn btn-secondary">Experience &amp; CV</a> <a href="https://www.linkedin.com/in/ksenia-kharitonova-5680609/" class="btn btn-secondary">Contact me on LinkedIn</a></p>
 </div>
-<section id="from-research-questions-to-working-nlp-systems" class="level2">
-<h2 class="anchored" data-anchor-id="from-research-questions-to-working-nlp-systems">From research questions to working NLP systems</h2>
-<p>I build NLP and LLM systems that turn research ideas into usable, testable solutions. My work spans conversational AI, retrieval-augmented generation, multilingual NLP, model evaluation, and tool-based assistants. Across these areas, I focus on the same challenge: translating an ambiguous real-world problem into a sound technical design, combining models with the right data and system constraints, and evaluating whether the resulting system is reliable enough for its intended use.</p>
-<p>My background helps me approach this work from several angles. Mathematics and economics gave me a strong quantitative foundation, while finance and consulting taught me to frame problems around decisions, risks, and practical outcomes. I then moved into AI through a master’s degree, multilingual NLP research at the Barcelona Supercomputing Center, and a PhD focused on reliable, domain-aware conversational systems. Today, I combine academic research with applied development: designing experiments, building prototypes and data pipelines, evaluating LLM behaviour, and turning findings into systems that can be demonstrated, tested, and improved with domain experts and end users.</p>
+<section id="what-did-we-actually-measure" class="level2">
+<h2 class="anchored" data-anchor-id="what-did-we-actually-measure">What did we actually measure?</h2>
+<p>In one of our experiments, the intent classifier for a bus timetable assistant achieved a macro-F1 of 1.00 across two intent classes. The assistant completed only 16 of 50 scripted tasks.</p>
+<p>I co-designed and implemented the <a href="./projects.html#logs2chatbot">Logs2Chatbot</a> pipeline. We used the failed conversations to identify and repair problems in the dialogue logic. The assistant then completed all 50 tasks in the same test suite. The classifier’s macro-F1 was still 1.00. Had we evaluated the classifier alone, we would have missed both the problem and the improvement.</p>
+<p><a href="https://doi.org/10.32604/cmc.2026.075777">Paper, Tables 4 and 11</a> · <a href="https://github.com/trustboost-ugr/Logs2Chatbot/blob/main/phase2-harness/measure_kpis.py">Python evaluation code</a> · <a href="https://doi.org/10.21437/IberSPEECH.2026-48">IberSPEECH 2026</a></p>
 </section>
-<section id="three-examples" class="level2">
-<h2 class="anchored" data-anchor-id="three-examples">Three examples</h2>
-<section id="using-llms-to-build-and-test-conversational-assistants" class="level3">
-<h3 class="anchored" data-anchor-id="using-llms-to-build-and-test-conversational-assistants">Using LLMs to build and test conversational assistants</h3>
-<p>Can LLMs turn dialogue examples into a working assistant? In <a href="./projects.html#logs2chatbot">Logs2Chatbot</a>, I co-designed and implemented a workflow that uses large language models to generate executable Rasa projects from dialogue logs. It combines LLM-based code generation with artifact validation, scripted conversation tests, and targeted repair. I worked on data preparation, implementation, and evaluation, examining both task completion and the corrections needed to make generated assistants run reliably.</p>
+<section id="what-can-a-successful-conversation-hide" class="level2">
+<h2 class="anchored" data-anchor-id="what-can-a-successful-conversation-hide">What can a successful conversation hide?</h2>
+<p>Suppose I tell an assistant that I can come on Tuesday or Thursday. It offers me Tuesday, which is perfectly acceptable. How would I know whether it remembered Thursday?</p>
+<p>For <a href="./projects.html#sgd-plus">SGD+</a>, I designed a benchmark in English and Spanish and wrote software to compare the options a model retains after each user turn with the full set the user would accept.</p>
 </section>
-<section id="evaluating-retrieval-augmented-generation-for-clinical-questions" class="level3">
-<h3 class="anchored" data-anchor-id="evaluating-retrieval-augmented-generation-for-clinical-questions">Evaluating retrieval-augmented generation for clinical questions</h3>
-<p>Does providing relevant evidence help language models answer specialised questions more reliably? In <a href="./projects.html#evidence-grounded-qa">two studies on clinical question answering</a>, I built and evaluated offline retrieval-augmented generation (RAG) prototypes using Spanish clinical practice guidelines. The experiments combined passage retrieval with generative language models, while medical experts assessed answer quality and support from the retrieved evidence. This work examines the strengths and limitations of evidence-grounded generation in a demanding domain; it does not establish readiness for clinical use.</p>
-</section>
-<section id="testing-whether-llms-can-track-constraints-and-negotiate-valid-alternatives" class="level3">
-<h3 class="anchored" data-anchor-id="testing-whether-llms-can-track-constraints-and-negotiate-valid-alternatives">Testing whether LLMs can track constraints and negotiate valid alternatives</h3>
-<p>A conversational assistant needs to understand not only what a user wants, but also what changes as the conversation develops. In SGD+ and Negotiation-SGD+, I develop structured representations, datasets, and evaluation methods to test LLM-based dialogue state tracking and constraint-aware decision-making. SGD+ represents requirements such as time intervals, alternatives, and exclusions as sets of acceptable options. Negotiation-SGD+ extends this work to hard constraints, soft preferences, explicit relaxations, and offer history. The ongoing research uses structured semantic parsing and deterministic validation to distinguish errors in understanding the dialogue from errors in assessing feasibility, selecting counteroffers, or validating a final agreement.</p>
-</section>
-</section>
-<section id="get-in-touch" class="level2">
-<h2 class="anchored" data-anchor-id="get-in-touch">Get in touch</h2>
-<p>I welcome conversations about applied research, conversational systems, and NLP engineering. The best professional contact route is <a href="https://www.linkedin.com/in/ksenia-kharitonova-5680609/">LinkedIn</a>.</p>
-<p><a href="https://scholar.google.com/citations?hl=en&amp;user=kI1i1u0AAAAJ">Google Scholar</a> · <a href="https://orcid.org/0000-0002-9139-2622">ORCID</a> · <a href="https://github.com/ksenia-kh">GitHub</a> · <a href="https://www.linkedin.com/in/ksenia-kharitonova-5680609/">LinkedIn</a></p>
+<section id="evidence-and-multilingual-data" class="level2">
+<h2 class="anchored" data-anchor-id="evidence-and-multilingual-data">Evidence and multilingual data</h2>
+<p>I built <a href="./projects.html#evidence-grounded-qa">question answering prototypes</a> that retrieve evidence from Spanish clinical guidelines and evaluated them with medical experts. I also contributed to <a href="./projects.html#escorpiusdialog">esCorpiusDialog</a>, a collection of 30.3 million reconstructed dialogue records in Spanish, Catalan, Basque and Galician.</p>
+<p><a href="https://hdl.handle.net/10481/114801">PhD thesis</a> · <a href="./publications.html">Publications and datasets</a> · <a href="https://scholar.google.com/citations?hl=en&amp;user=kI1i1u0AAAAJ">Google Scholar</a> · <a href="https://github.com/ksenia-kh">GitHub</a> · <a href="https://orcid.org/0000-0002-9139-2622">ORCID</a></p>
 
 
 </section>
