@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Career and education summary for Ksenia Kharitonova, AI researcher and NLP engineer.">
+<meta name="description" content="Ksenia Kharitonova · AI researcher and NLP engineer · Barcelona, Spain">
 
 <title>Experience &amp; CV – Ksenia Kharitonova</title>
 <style>
@@ -142,7 +142,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div class="description">
-    Career and education summary for Ksenia Kharitonova, AI researcher and NLP engineer.
+    Ksenia Kharitonova · AI researcher and NLP engineer · Barcelona, Spain
   </div>
 </div>
 
@@ -159,38 +159,60 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p><a href="files/Ksenia_Kharitonova_CV.pdf" class="btn btn-primary">Download the PDF CV</a></p>
-<p>My work has developed through several distinct stages. Economics and mathematics provided the quantitative foundation; finance and consulting added experience framing analysis around practical decisions. I later studied artificial intelligence and moved into multilingual NLP, first in language-technology engineering and then in overlapping academic research and applied industry roles. That path now shapes how I approach conversational systems: as both research objects and working software that must be tested against data, constraints, and source evidence.</p>
+<p><a href="files/Ksenia_Kharitonova_CV.pdf" class="btn btn-primary">Download my CV (PDF)</a> <a href="https://www.linkedin.com/in/ksenia-kharitonova-5680609/" class="btn btn-secondary">Contact me on LinkedIn</a></p>
+<p>I am interested in applied science and research engineering roles in NLP, as well as senior engineering positions where I can design and run experiments. I am based in Barcelona and open to remote work from Spain or hybrid work in Barcelona.</p>
 <section id="current-appointments" class="level2">
-<h2 class="anchored" data-anchor-id="current-appointments">Current appointments</h2>
-<p><strong>University of Granada — AI Researcher</strong> — <em>February 2023–present</em></p>
-<p>Research on task-oriented conversational systems, evidence-grounded question answering, structured dialogue, and language-resource evaluation. I <a href="https://lsi.ugr.es/investigacion/tesis">completed my PhD cum laude at the University of Granada in 2026</a> with a thesis on hybrid task-oriented conversational systems.</p>
-<p><strong>LHF Labs — Senior Data Scientist</strong> — <em>October 2022–April 2024; October 2025–present</em></p>
-<p>Applied NLP engineering across conversational access to public information, retrieval-based question answering, multilingual data, and model evaluation. This appointment overlaps with my university research rather than following it as a separate career stage.</p>
+<h2 class="anchored" data-anchor-id="current-appointments">Research and engineering</h2>
+<section id="ugr" class="level3">
+<h3 class="anchored" data-anchor-id="ugr">University of Granada · AI Researcher</h3>
+<p><em>February 2023 – present</em></p>
+<p>Much of my research concerns a practical question. If a conversation appears to have gone well, how can we establish that the assistant understood the user’s requirements and acted on them correctly?</p>
+<ul>
+<li>I developed <a href="./projects.html#sgd-plus">SGD+</a>, an English and Spanish benchmark for tracking changing requirements. I wrote the Python evaluation software that compares the options left open by the user with those retained by a model.</li>
+<li>I co-designed and implemented <a href="./projects.html#logs2chatbot">Logs2Chatbot</a>. We generated eight assistants from English and French dialogues and used scripted conversations to diagnose and repair failures.</li>
+<li>I built <a href="./projects.html#evidence-grounded-qa">question answering prototypes</a> over Spanish clinical guidelines and worked with medical experts to assess whether the retrieved evidence supported the answers.</li>
+<li>I contributed to <a href="./projects.html#escorpiusdialog">esCorpiusDialog</a>, a multilingual corpus of 30.3 million dialogue records, and to experiments fine-tuning and evaluating language models on dialogue data.</li>
+</ul>
+<p><a href="https://hdl.handle.net/10481/114801">PhD thesis</a> · <a href="./publications.html">Papers and datasets</a></p>
+</section>
+<section id="lhf-labs" class="level3">
+<h3 class="anchored" data-anchor-id="lhf-labs">LHF Labs</h3>
+<p><strong>AI systems engineering</strong> · <em>October 2025 – November 2026</em></p>
+<p>I built Python tools that connected language models to public-sector APIs through the Model Context Protocol (MCP). My work included translating requests into typed arguments, resolving ambiguous inputs and writing regression tests for tool selection and parameter handling. <a href="./projects.html#tool-use">How I approach testing tool use</a></p>
+<p><strong>Senior NLP Data Scientist</strong> · <em>October 2022 – April 2024</em></p>
+<p>I led the technical implementation of a retrieval-augmented question answering prototype, from document processing and hybrid search to reranking, generation and source attribution. I designed the evaluation protocol and analysed errors with the colleagues who reviewed the answers. I also coordinated annotation and built training data for emotion classification and summarisation.</p>
+<p>In a separate model compression project, I implemented low-rank attention and feed-forward layers in PyTorch and measured how the changes affected memory use, inference speed and model quality.</p>
+</section>
+<section id="research-stay" class="level3">
+<h3 class="anchored" data-anchor-id="research-stay">RWTH Aachen University and AppTek · Doctoral research stay</h3>
+<p><em>October – December 2025</em></p>
+<p>I adapted our assistant generation method to a proprietary dialogue platform. I built and tested four prototypes, using validation errors and dialogue traces to identify where the generated flows broke down. <a href="./projects.html#proprietary-dialogue-secondment">What transferred to the second platform</a></p>
+</section>
 </section>
 <section id="earlier-nlp-experience" class="level2">
 <h2 class="anchored" data-anchor-id="earlier-nlp-experience">Earlier NLP experience</h2>
-<p><strong>RWTH Aachen University and AppTek — PhD research secondment</strong> — <em>October–December 2025</em></p>
-<p>I designed and tested an LLM-assisted workflow for turning dialogue material into executable flows in an underdocumented proprietary framework. The work combined constrained artifact generation, platform validation, targeted repair, and scripted behavioural testing, first on MultiWOZ and then on approved internal material. It produced research prototypes rather than a deployed system; the code, data, and unfinished report are not public. <a href="./projects.html#proprietary-dialogue-secondment">Read the method-level project account.</a></p>
-<p><strong>Barcelona Supercomputing Center — Research Language Engineer</strong> — <em>April 2021–October 2022</em></p>
-<p>Multilingual and low-resource machine translation, transfer learning, model training, and evaluation for Catalan and other European languages.</p>
-<p><strong>Emma Learning — Data Scientist and NLP Specialist</strong> — <em>April 2018–April 2019</em></p>
-<p>NLP methods for analysing the difficulty and grammatical structure of English-learning material.</p>
+<p><strong>Barcelona Supercomputing Center · Research Language Engineer</strong> · <em>April 2021 – October 2022</em></p>
+<p>I trained and evaluated multilingual translation and summarisation models with PyTorch and Fairseq on a SLURM cluster. My work included transfer learning with shallow decoders and the effect of training data quality on Catalan–English translation. <a href="./publications.html#machine-translation">Machine translation papers</a></p>
+<p><strong>EMMA Learning · Data Scientist and NLP Specialist</strong> · <em>April 2018 – April 2019</em></p>
+<p>I built a classifier to estimate the reading level of English texts. I extracted lexical and grammatical features with spaCy and compared classifiers in scikit-learn using tenfold cross-validation.</p>
 </section>
 <section id="earlier-finance-and-consulting-experience" class="level2">
-<h2 class="anchored" data-anchor-id="earlier-finance-and-consulting-experience">Earlier finance and consulting experience</h2>
-<p><strong>Finance and consulting — quantitative and advisory roles in Russia and Europe</strong> — <em>before 2018</em></p>
-<p>Before moving into NLP, I worked in finance and consulting on quantitative and investment analysis, structured comparisons, and decision support. This experience taught me to frame technical analysis around the decision it needs to inform. My <a href="https://www.linkedin.com/in/ksenia-kharitonova-5680609/">LinkedIn profile</a> contains the role-by-role employment record.</p>
+<h2 class="anchored" data-anchor-id="earlier-finance-and-consulting-experience">Finance and consulting</h2>
+<p>Before moving into NLP, I worked in debt capital markets, private equity and independent financial consulting. I prepared materials for corporate bond placements, built financial models and evaluated investment opportunities.</p>
+<p>One question I would particularly like to investigate is how a language model could help an analyst revisit earlier conclusions. If a company revises its guidance, which assumptions in the analysis have changed? Which conclusions still hold, and what evidence supports them?</p>
+<p>I passed Levels I and II of the CFA Program in 2009 and 2011, respectively.</p>
 </section>
 <section id="education" class="level2">
 <h2 class="anchored" data-anchor-id="education">Education</h2>
-<p><strong>PhD, cum laude, University of Granada, 2026.</strong> Research focus: hybrid task-oriented conversational systems combining language models with explicit structure and control.</p>
-<p><strong>Master’s degree in Artificial Intelligence, Universitat Politècnica de Catalunya, 2021.</strong> Thesis on using linguistic knowledge to address gender bias in neural machine translation.</p>
-<p><strong>Specialist degree in Economics and Mathematics, Perm State University, 2007.</strong> Quantitative training in economics, mathematics, and multilevel optimization.</p>
+<ul>
+<li><strong>PhD in Artificial Intelligence, cum laude</strong>, University of Granada, 2026. <a href="https://hdl.handle.net/10481/114801">Thesis on hybrid conversational systems</a>.</li>
+<li><strong>Master’s degree in Artificial Intelligence</strong>, Universitat Politècnica de Catalunya, 2021. My thesis examined how linguistic information could help reduce gender bias in neural machine translation.</li>
+<li><strong>Specialist degree in Economics and Mathematics, with honours</strong>, Perm State University, 2007. My thesis concerned multilevel optimisation.</li>
+</ul>
 </section>
 <section id="research-record-and-contact" class="level2">
 <h2 class="anchored" data-anchor-id="research-record-and-contact">Research record and contact</h2>
-<p>See <a href="./projects.html">selected work</a> for project evidence and <a href="./publications.html">publications and outputs</a> for papers, code, and datasets. For the broader record, visit <a href="https://scholar.google.com/citations?hl=en&amp;user=kI1i1u0AAAAJ">Google Scholar</a> or <a href="https://orcid.org/0000-0002-9139-2622">ORCID</a>. The best professional contact route is <a href="https://www.linkedin.com/in/ksenia-kharitonova-5680609/">LinkedIn</a>.</p>
+<p><a href="./projects.html">Selected work</a> · <a href="./publications.html">Publications</a> · <a href="https://scholar.google.com/citations?hl=en&amp;user=kI1i1u0AAAAJ">Google Scholar</a> · <a href="https://orcid.org/0000-0002-9139-2622">ORCID</a> · <a href="https://github.com/ksenia-kh">GitHub</a> · <a href="https://www.linkedin.com/in/ksenia-kharitonova-5680609/">LinkedIn</a></p>
 
 
 </section>
