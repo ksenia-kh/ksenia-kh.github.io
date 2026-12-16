@@ -1,50 +1,70 @@
 ---
 title: "Experience & CV"
-description: "Career and education summary for Ksenia Kharitonova, AI researcher and NLP engineer."
+description: "Ksenia Kharitonova · AI researcher and NLP engineer · Barcelona, Spain"
 ---
 
-[Download the PDF CV](files/Ksenia_Kharitonova_CV.pdf){.btn .btn-primary}
+[Download my CV (PDF)](files/Ksenia_Kharitonova_CV.pdf){.btn .btn-primary}
+[Contact me on LinkedIn](https://www.linkedin.com/in/ksenia-kharitonova-5680609/){.btn .btn-secondary}
 
-My work has developed through several distinct stages. Economics and mathematics provided the quantitative foundation; finance and consulting added experience framing analysis around practical decisions. I later studied artificial intelligence and moved into multilingual NLP, first in language-technology engineering and then in overlapping academic research and applied industry roles. That path now shapes how I approach conversational systems: as both research objects and working software that must be tested against data, constraints, and source evidence.
+I am interested in applied science and research engineering roles in NLP, as well as senior engineering positions where I can design and run experiments. I am based in Barcelona and open to remote work from Spain or hybrid work in Barcelona.
 
-## Current appointments
+## Research and engineering {#current-appointments}
 
-**University of Granada — AI Researcher** — *February 2023–present*
+### University of Granada · AI Researcher {#ugr}
 
-Research on task-oriented conversational systems, evidence-grounded question answering, structured dialogue, and language-resource evaluation. I [completed my PhD cum laude at the University of Granada in 2026](https://lsi.ugr.es/investigacion/tesis) with a thesis on hybrid task-oriented conversational systems.
+*February 2023 – present*
 
-**LHF Labs — Senior Data Scientist** — *October 2022–April 2024; October 2025–present*
+Much of my research concerns a practical question. If a conversation appears to have gone well, how can we establish that the assistant understood the user's requirements and acted on them correctly?
 
-Applied NLP engineering across conversational access to public information, retrieval-based question answering, multilingual data, and model evaluation. This appointment overlaps with my university research rather than following it as a separate career stage.
+- I developed [SGD+](projects.qmd#sgd-plus), an English and Spanish benchmark for tracking changing requirements. I wrote the Python evaluation software that compares the options left open by the user with those retained by a model.
+- I co-designed and implemented [Logs2Chatbot](projects.qmd#logs2chatbot). We generated eight assistants from English and French dialogues and used scripted conversations to diagnose and repair failures.
+- I built [question answering prototypes](projects.qmd#evidence-grounded-qa) over Spanish clinical guidelines and worked with medical experts to assess whether the retrieved evidence supported the answers.
+- I contributed to [esCorpiusDialog](projects.qmd#escorpiusdialog), a multilingual corpus of 30.3 million dialogue records, and to experiments fine-tuning and evaluating language models on dialogue data.
 
-## Earlier NLP experience
+[PhD thesis](https://hdl.handle.net/10481/114801) · [Papers and datasets](publications.qmd)
 
-**RWTH Aachen University and AppTek — PhD research secondment** — *October–December 2025*
+### LHF Labs {#lhf-labs}
 
-I designed and tested an LLM-assisted workflow for turning dialogue material into executable flows in an underdocumented proprietary framework. The work combined constrained artifact generation, platform validation, targeted repair, and scripted behavioural testing, first on MultiWOZ and then on approved internal material. It produced research prototypes rather than a deployed system; the code, data, and unfinished report are not public. [Read the method-level project account.](projects.qmd#proprietary-dialogue-secondment)
+**AI systems engineering** · *October 2025 – November 2026*
 
-**Barcelona Supercomputing Center — Research Language Engineer** — *April 2021–October 2022*
+I built Python tools that connected language models to public-sector APIs through the Model Context Protocol (MCP). My work included translating requests into typed arguments, resolving ambiguous inputs and writing regression tests for tool selection and parameter handling. [How I approach testing tool use](projects.qmd#tool-use)
 
-Multilingual and low-resource machine translation, transfer learning, model training, and evaluation for Catalan and other European languages.
+**Senior NLP Data Scientist** · *October 2022 – April 2024*
 
-**Emma Learning — Data Scientist and NLP Specialist** — *April 2018–April 2019*
+I led the technical implementation of a retrieval-augmented question answering prototype, from document processing and hybrid search to reranking, generation and source attribution. I designed the evaluation protocol and analysed errors with the colleagues who reviewed the answers. I also coordinated annotation and built training data for emotion classification and summarisation.
 
-NLP methods for analysing the difficulty and grammatical structure of English-learning material.
+In a separate model compression project, I implemented low-rank attention and feed-forward layers in PyTorch and measured how the changes affected memory use, inference speed and model quality.
 
-## Earlier finance and consulting experience
+### RWTH Aachen University and AppTek · Doctoral research stay {#research-stay}
 
-**Finance and consulting — quantitative and advisory roles in Russia and Europe** — *before 2018*
+*October – December 2025*
 
-Before moving into NLP, I worked in finance and consulting on quantitative and investment analysis, structured comparisons, and decision support. This experience taught me to frame technical analysis around the decision it needs to inform. My [LinkedIn profile](https://www.linkedin.com/in/ksenia-kharitonova-5680609/) contains the role-by-role employment record.
+I adapted our assistant generation method to a proprietary dialogue platform. I built and tested four prototypes, using validation errors and dialogue traces to identify where the generated flows broke down. [What transferred to the second platform](projects.qmd#proprietary-dialogue-secondment)
 
-## Education
+## Earlier NLP experience {#earlier-nlp-experience}
 
-**PhD, cum laude, University of Granada, 2026.** Research focus: hybrid task-oriented conversational systems combining language models with explicit structure and control.
+**Barcelona Supercomputing Center · Research Language Engineer** · *April 2021 – October 2022*
 
-**Master's degree in Artificial Intelligence, Universitat Politècnica de Catalunya, 2021.** Thesis on using linguistic knowledge to address gender bias in neural machine translation.
+I trained and evaluated multilingual translation and summarisation models with PyTorch and Fairseq on a SLURM cluster. My work included transfer learning with shallow decoders and the effect of training data quality on Catalan–English translation. [Machine translation papers](publications.qmd#machine-translation)
 
-**Specialist degree in Economics and Mathematics, Perm State University, 2007.** Quantitative training in economics, mathematics, and multilevel optimization.
+**EMMA Learning · Data Scientist and NLP Specialist** · *April 2018 – April 2019*
 
-## Research record and contact
+I built a classifier to estimate the reading level of English texts. I extracted lexical and grammatical features with spaCy and compared classifiers in scikit-learn using tenfold cross-validation.
 
-See [selected work](projects.qmd) for project evidence and [publications and outputs](publications.qmd) for papers, code, and datasets. For the broader record, visit [Google Scholar](https://scholar.google.com/citations?hl=en&user=kI1i1u0AAAAJ) or [ORCID](https://orcid.org/0000-0002-9139-2622). The best professional contact route is [LinkedIn](https://www.linkedin.com/in/ksenia-kharitonova-5680609/).
+## Finance and consulting {#earlier-finance-and-consulting-experience}
+
+Before moving into NLP, I worked in debt capital markets, private equity and independent financial consulting. I prepared materials for corporate bond placements, built financial models and evaluated investment opportunities.
+
+One question I would particularly like to investigate is how a language model could help an analyst revisit earlier conclusions. If a company revises its guidance, which assumptions in the analysis have changed? Which conclusions still hold, and what evidence supports them?
+
+I passed Levels I and II of the CFA Program in 2009 and 2011, respectively.
+
+## Education {#education}
+
+- **PhD in Artificial Intelligence, cum laude**, University of Granada, 2026. [Thesis on hybrid conversational systems](https://hdl.handle.net/10481/114801).
+- **Master's degree in Artificial Intelligence**, Universitat Politècnica de Catalunya, 2021. My thesis examined how linguistic information could help reduce gender bias in neural machine translation.
+- **Specialist degree in Economics and Mathematics, with honours**, Perm State University, 2007. My thesis concerned multilevel optimisation.
+
+## Research record and contact {#research-record-and-contact}
+
+[Selected work](projects.qmd) · [Publications](publications.qmd) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=kI1i1u0AAAAJ) · [ORCID](https://orcid.org/0000-0002-9139-2622) · [GitHub](https://github.com/ksenia-kh) · [LinkedIn](https://www.linkedin.com/in/ksenia-kharitonova-5680609/)
