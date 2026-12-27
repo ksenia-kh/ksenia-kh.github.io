@@ -3,7 +3,7 @@ title: "Publications and datasets"
 description: "Selected work on conversational systems, clinical question answering, multilingual data and machine translation."
 ---
 
-[Papers](#published-papers) · [Datasets](#released-datasets) · [PhD thesis](#phd-thesis) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=kI1i1u0AAAAJ) · [ORCID](https://orcid.org/0000-0002-9139-2622)
+[Papers](#published-papers) · [Datasets](#released-datasets) · [PhD thesis](#phd-thesis) · [Master’s thesis](#masters-thesis) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=kI1i1u0AAAAJ) · [ORCID](https://orcid.org/0000-0002-9139-2622)
 
 ## Published papers {#published-papers}
 
@@ -79,3 +79,8 @@ Dialogue sequences extracted from film subtitles in Spanish, Catalan, Basque and
 Ksenia Kharitonova Yakusheva. University of Granada, 2026. Supervised by David Griol and Zoraida Callejas.
 
 The thesis brings together my work on dialogue control, retrieval of supporting evidence and the construction of multilingual dialogue resources. [University record](https://produccioncientifica.ugr.es/documentos/6acebd2e2a6a8ab5689f33c6)
+
+## Master’s thesis {#masters-thesis}
+
+**[Linguistics4fairness: Neutralizing Gender Bias in Neural Machine Translation by Introducing Linguistic Knowledge](https://upcommons.upc.edu/handle/2117/348437)**\
+Ksenia Kharitonova. Universitat Politècnica de Catalunya, 2021. Supervised by Marta R. Costa-jussà.

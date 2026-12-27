@@ -93,7 +93,7 @@ I passed Level I of the CFA Program in 2009 and Level II in 2011, both on my fir
 ## Education {#education}
 
 - **PhD in Artificial Intelligence, cum laude**, University of Granada, 2026. [Thesis on hybrid conversational systems](https://hdl.handle.net/10481/114801).
-- **Master's degree in Artificial Intelligence**, Universitat Politècnica de Catalunya, 2021. My thesis examined how linguistic information could help reduce gender bias in neural machine translation.
+- **Master's degree in Artificial Intelligence**, Universitat Politècnica de Catalunya, 2021. [Thesis on gender bias in neural machine translation](https://upcommons.upc.edu/handle/2117/348437).
 - **Specialist degree in Economics and Mathematics, with honours**, Perm State University, 2007. I specialised in Mathematical Methods in Economics and wrote my thesis on multilevel optimisation.
 
 ## Research record and contact {#research-record-and-contact}

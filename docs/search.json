@@ -32,7 +32,7 @@
     "href": "index.html#finance-and-nlp",
     "title": "Ksenia Kharitonova",
     "section": "Which conclusions still hold?",
-    "text": "Which conclusions still hold?\nBefore moving into NLP, I built financial models and wrote investment memoranda. Suppose a company announces that a new factory will open six months later than planned. I would revisit my sales forecast for that calendar year. I might well leave my estimate of annual output at full capacity unchanged.\nI would particularly like to investigate whether a language model could make that distinction and trace each forecast back to the assumptions behind it.\nPhD thesis · Publications and datasets · Google Scholar · GitHub · ORCID"
+    "text": "Which conclusions still hold?\nBefore moving into NLP, I built financial models and wrote investment memoranda. Suppose a company announces that a new factory will open six months later than planned. I would revisit my sales forecast for that calendar year. I might well leave my estimate of annual output at full capacity unchanged.\nI would particularly like to investigate whether a language model could make that distinction and trace each forecast back to the assumptions behind it.\nPhD thesis · Master’s thesis · Publications and datasets · Google Scholar · GitHub · ORCID"
   },
   {
     "objectID": "projects.html",
@@ -95,14 +95,14 @@
     "href": "projects.html#multilingual-data",
     "title": "Selected work",
     "section": "Multilingual NLP · How does the choice of training data affect a model?",
-    "text": "Multilingual NLP · How does the choice of training data affect a model?\nAt the Barcelona Supercomputing Center, I trained and evaluated machine translation and summarisation models using PyTorch and Fairseq. For WMT 2021, we initialised a multilingual encoder with XLM-R and trained a shallow decoder for translation between four Romance languages. In a separate Catalan–English study, we examined how filtering sentence pairs affected translation quality across domains.\nI later designed and implemented the processing software for ChatSubs, which extracts dialogue from film subtitles in four languages. ChatSubs became one of the sources for esCorpiusDialog. I also contributed to the design and interpretation of the multilingual web corpus esCorpius-m.\nIn EsCorpiusBias, we compared a Spanish BERT model (BETO) with two baselines for detecting racism and sexism in dialogue. BETO had the highest F1 in each of the development settings. When we compared the errors on the same examples using McNemar’s exact test, none of the pairwise differences reached statistical significance.\nWMT 2021 · SIGUL 2022 · ChatSubs code · ChatSubs dataset · Related papers"
+    "text": "Multilingual NLP · How does the choice of training data affect a model?\nIn my master’s thesis, I tested whether adding linguistic information to a Transformer helped it choose the correct grammatical gender when translating names of occupations.\nAt the Barcelona Supercomputing Center, I trained and evaluated machine translation and summarisation models using PyTorch and Fairseq. For WMT 2021, we initialised a multilingual encoder with XLM-R and trained a shallow decoder for translation between four Romance languages. In a separate Catalan–English study, we examined how filtering sentence pairs affected translation quality across domains.\nI later designed and implemented the processing software for ChatSubs, which extracts dialogue from film subtitles in four languages. ChatSubs became one of the sources for esCorpiusDialog. I also contributed to the design and interpretation of the multilingual web corpus esCorpius-m.\nIn EsCorpiusBias, we compared a Spanish BERT model (BETO) with two baselines for detecting racism and sexism in dialogue. BETO had the highest F1 in each of the development settings. When we compared the errors on the same examples using McNemar’s exact test, none of the pairwise differences reached statistical significance.\nWMT 2021 · SIGUL 2022 · ChatSubs code · ChatSubs dataset · Related papers"
   },
   {
     "objectID": "publications.html",
     "href": "publications.html",
     "title": "Publications and datasets",
     "section": "",
-    "text": "Papers · Datasets · PhD thesis · Google Scholar · ORCID"
+    "text": "Papers · Datasets · PhD thesis · Master’s thesis · Google Scholar · ORCID"
   },
   {
     "objectID": "publications.html#published-papers",
@@ -124,6 +124,13 @@
     "title": "Publications and datasets",
     "section": "PhD thesis",
     "text": "PhD thesis\nTask-oriented hybrid conversational systems: towards flexible, domain-aware and reliable conversational interaction combining LLMs and rule-based approaches\nKsenia Kharitonova Yakusheva. University of Granada, 2026. Supervised by David Griol and Zoraida Callejas.\nThe thesis brings together my work on dialogue control, retrieval of supporting evidence and the construction of multilingual dialogue resources. University record"
+  },
+  {
+    "objectID": "publications.html#masters-thesis",
+    "href": "publications.html#masters-thesis",
+    "title": "Publications and datasets",
+    "section": "Master’s thesis",
+    "text": "Master’s thesis\nLinguistics4fairness: Neutralizing Gender Bias in Neural Machine Translation by Introducing Linguistic Knowledge\nKsenia Kharitonova. Universitat Politècnica de Catalunya, 2021. Supervised by Marta R. Costa-jussà."
   },
   {
     "objectID": "cv.html",
@@ -158,7 +165,7 @@
     "href": "cv.html#education",
     "title": "Experience & CV",
     "section": "Education",
-    "text": "Education\n\nPhD in Artificial Intelligence, cum laude, University of Granada, 2026. Thesis on hybrid conversational systems.\nMaster’s degree in Artificial Intelligence, Universitat Politècnica de Catalunya, 2021. My thesis examined how linguistic information could help reduce gender bias in neural machine translation.\nSpecialist degree in Economics and Mathematics, with honours, Perm State University, 2007. I specialised in Mathematical Methods in Economics and wrote my thesis on multilevel optimisation."
+    "text": "Education\n\nPhD in Artificial Intelligence, cum laude, University of Granada, 2026. Thesis on hybrid conversational systems.\nMaster’s degree in Artificial Intelligence, Universitat Politècnica de Catalunya, 2021. Thesis on gender bias in neural machine translation.\nSpecialist degree in Economics and Mathematics, with honours, Perm State University, 2007. I specialised in Mathematical Methods in Economics and wrote my thesis on multilevel optimisation."
   },
   {
     "objectID": "cv.html#research-record-and-contact",

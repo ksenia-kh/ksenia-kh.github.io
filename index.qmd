@@ -41,4 +41,4 @@ Before moving into NLP, I [built financial models and wrote investment memoranda
 
 I would particularly like to investigate whether a language model could make that distinction and trace each forecast back to the assumptions behind it.
 
-[PhD thesis](https://hdl.handle.net/10481/114801) · [Publications and datasets](publications.qmd) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=kI1i1u0AAAAJ) · [GitHub](https://github.com/ksenia-kh) · [ORCID](https://orcid.org/0000-0002-9139-2622)
+[PhD thesis](https://hdl.handle.net/10481/114801) · [Master’s thesis](https://upcommons.upc.edu/handle/2117/348437) · [Publications and datasets](publications.qmd) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=kI1i1u0AAAAJ) · [GitHub](https://github.com/ksenia-kh) · [ORCID](https://orcid.org/0000-0002-9139-2622)

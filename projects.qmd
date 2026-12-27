@@ -85,6 +85,8 @@ Of the 30.3 million reconstructed dialogue records, 99.11% are in Spanish. The B
 
 ## Multilingual NLP · How does the choice of training data affect a model? {#multilingual-data}
 
+In my [master’s thesis](https://upcommons.upc.edu/handle/2117/348437), I tested whether adding linguistic information to a Transformer helped it choose the correct grammatical gender when translating names of occupations.
+
 At the Barcelona Supercomputing Center, I trained and evaluated machine translation and summarisation models using PyTorch and Fairseq. For WMT 2021, we initialised a multilingual encoder with XLM-R and trained a shallow decoder for translation between four Romance languages. In a separate Catalan–English study, we examined how filtering sentence pairs affected translation quality across domains.
 
 I later designed and implemented the processing software for ChatSubs, which extracts dialogue from film subtitles in four languages. ChatSubs became one of the sources for [esCorpiusDialog](#escorpiusdialog). I also contributed to the design and interpretation of the multilingual web corpus [esCorpius-m](https://doi.org/10.3390/app132212155).
