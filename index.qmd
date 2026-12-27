@@ -35,4 +35,10 @@ For [SGD+](projects.qmd#sgd-plus), I designed a benchmark in English and Spanish
 
 I built [question answering prototypes](projects.qmd#evidence-grounded-qa) that retrieve evidence from Spanish clinical guidelines and evaluated them with medical experts. I also contributed to [esCorpiusDialog](projects.qmd#escorpiusdialog), a collection of 30.3 million reconstructed dialogue records in Spanish, Catalan, Basque and Galician.
 
+## Which conclusions still hold? {#finance-and-nlp}
+
+Before moving into NLP, I [built financial models and wrote investment memoranda](cv.qmd#earlier-finance-and-consulting-experience). Suppose a company announces that a new factory will open six months later than planned. I would revisit my sales forecast for that calendar year. I might well leave my estimate of annual output at full capacity unchanged.
+
+I would particularly like to investigate whether a language model could make that distinction and trace each forecast back to the assumptions behind it.
+
 [PhD thesis](https://hdl.handle.net/10481/114801) · [Publications and datasets](publications.qmd) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=kI1i1u0AAAAJ) · [GitHub](https://github.com/ksenia-kh) · [ORCID](https://orcid.org/0000-0002-9139-2622)

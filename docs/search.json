@@ -25,7 +25,14 @@
     "href": "index.html#evidence-and-multilingual-data",
     "title": "Ksenia Kharitonova",
     "section": "Evidence and multilingual data",
-    "text": "Evidence and multilingual data\nI built question answering prototypes that retrieve evidence from Spanish clinical guidelines and evaluated them with medical experts. I also contributed to esCorpiusDialog, a collection of 30.3 million reconstructed dialogue records in Spanish, Catalan, Basque and Galician.\nPhD thesis · Publications and datasets · Google Scholar · GitHub · ORCID"
+    "text": "Evidence and multilingual data\nI built question answering prototypes that retrieve evidence from Spanish clinical guidelines and evaluated them with medical experts. I also contributed to esCorpiusDialog, a collection of 30.3 million reconstructed dialogue records in Spanish, Catalan, Basque and Galician."
+  },
+  {
+    "objectID": "index.html#finance-and-nlp",
+    "href": "index.html#finance-and-nlp",
+    "title": "Ksenia Kharitonova",
+    "section": "Which conclusions still hold?",
+    "text": "Which conclusions still hold?\nBefore moving into NLP, I built financial models and wrote investment memoranda. Suppose a company announces that a new factory will open six months later than planned. I would revisit my sales forecast for that calendar year. I might well leave my estimate of annual output at full capacity unchanged.\nI would particularly like to investigate whether a language model could make that distinction and trace each forecast back to the assumptions behind it.\nPhD thesis · Publications and datasets · Google Scholar · GitHub · ORCID"
   },
   {
     "objectID": "projects.html",
@@ -123,7 +130,7 @@
     "href": "cv.html",
     "title": "Experience & CV",
     "section": "",
-    "text": "Download my CV (PDF) Contact me on LinkedIn\nI am interested in applied science and research engineering roles in NLP, as well as senior engineering positions where I can design and run experiments. I am based in Barcelona and open to remote work from Spain or hybrid work in Barcelona."
+    "text": "Download my CV (PDF) Contact me on LinkedIn\nI am interested in applied science and research engineering roles in NLP, as well as senior engineering positions where I can design and run experiments. I am based in Barcelona and open to remote work from Spain or hybrid work in Barcelona.\nResearch and engineering · Earlier NLP experience · Finance and consulting · Education"
   },
   {
     "objectID": "cv.html#current-appointments",
@@ -144,14 +151,14 @@
     "href": "cv.html#earlier-finance-and-consulting-experience",
     "title": "Experience & CV",
     "section": "Finance and consulting",
-    "text": "Finance and consulting\nBefore moving into NLP, I worked in debt capital markets, private equity and independent financial consulting. I prepared materials for corporate bond placements, built financial models and evaluated investment opportunities.\nOne question I would particularly like to investigate is how a language model could help an analyst revisit earlier conclusions. If a company revises its guidance, which assumptions in the analysis have changed? Which conclusions still hold, and what evidence supports them?\nI passed Levels I and II of the CFA Program in 2009 and 2011, respectively."
+    "text": "Finance and consulting\nI trained in economics and mathematics and began my career assessing investment projects in heavy industry. I subsequently worked in debt capital markets and private equity before becoming an independent consultant. I’d now like to explore how language models could help analysts revisit their forecasts when a company changes its plans.\n\nIndependent financial consulting\nApril 2014 – March 2018\nI worked part-time as an independent consultant, building financial models, researching markets and advising clients on deal structures. I prepared the supporting documents and presented proposals to prospective investors. My clients included businesses in digital services, payments and hospitality, as well as companies supplying oil refineries.\n\n\nPokrovka Finance · Private Equity Associate\nMoscow · April 2010 – April 2014\nI worked with the management teams of current and prospective portfolio companies on business plans, financial models and restructuring proposals. I usually had five or six projects running concurrently and supervised one or two analysts, depending on the project.\nI was part of the team responsible for the post-merger integration of Russian Railways’ locomotive repair and overhaul business. The business employed about 24,000 people and had factories in ten regions.\n\n\nDebt capital markets\nI worked as a debt capital markets analyst at two firms in Moscow. Of the ten investment memoranda I wrote, four were public.\n\nTroika Dialog · September 2009 – January 2010. I prepared six investment memoranda and more than 30 pitches, working in Russian and English. I also worked on credit rating advisory projects. The sectors I covered included banking, aviation and power generation.\nURALSIB Capital · May 2008 – September 2009. I wrote four investment memoranda and analysed issuers and risks for bond placements. I also worked on put options and two debt restructurings.\n\n\n\nInvestment project analysis\nZUMK-Invest · Perm · January 2007 – January 2008\nI joined as a lead specialist and was promoted to Head of the Investment Project Department after nine months. I prepared business plans, cash flow forecasts and budgets for projects in heavy machinery and coal mining. I also monitored the projects and reported on their progress to the board’s investment committee.\nErmak Investment Group · Market Analytics Trainee · Perm · Summer 2006\n\n\nFinancial qualifications\nI passed Level I of the CFA Program in 2009 and Level II in 2011, both on my first attempt."
   },
   {
     "objectID": "cv.html#education",
     "href": "cv.html#education",
     "title": "Experience & CV",
     "section": "Education",
-    "text": "Education\n\nPhD in Artificial Intelligence, cum laude, University of Granada, 2026. Thesis on hybrid conversational systems.\nMaster’s degree in Artificial Intelligence, Universitat Politècnica de Catalunya, 2021. My thesis examined how linguistic information could help reduce gender bias in neural machine translation.\nSpecialist degree in Economics and Mathematics, with honours, Perm State University, 2007. My thesis concerned multilevel optimisation."
+    "text": "Education\n\nPhD in Artificial Intelligence, cum laude, University of Granada, 2026. Thesis on hybrid conversational systems.\nMaster’s degree in Artificial Intelligence, Universitat Politècnica de Catalunya, 2021. My thesis examined how linguistic information could help reduce gender bias in neural machine translation.\nSpecialist degree in Economics and Mathematics, with honours, Perm State University, 2007. I specialised in Mathematical Methods in Economics and wrote my thesis on multilevel optimisation."
   },
   {
     "objectID": "cv.html#research-record-and-contact",

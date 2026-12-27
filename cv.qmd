@@ -8,6 +8,8 @@ description: "Ksenia Kharitonova · AI researcher and NLP engineer · Barcelona,
 
 I am interested in applied science and research engineering roles in NLP, as well as senior engineering positions where I can design and run experiments. I am based in Barcelona and open to remote work from Spain or hybrid work in Barcelona.
 
+[Research and engineering](#current-appointments) · [Earlier NLP experience](#earlier-nlp-experience) · [Finance and consulting](#earlier-finance-and-consulting-experience) · [Education](#education)
+
 ## Research and engineering {#current-appointments}
 
 ### University of Granada · AI Researcher {#ugr}
@@ -53,17 +55,46 @@ I built a classifier to estimate the reading level of English texts. I extracted
 
 ## Finance and consulting {#earlier-finance-and-consulting-experience}
 
-Before moving into NLP, I worked in debt capital markets, private equity and independent financial consulting. I prepared materials for corporate bond placements, built financial models and evaluated investment opportunities.
+I trained in economics and mathematics and began my career assessing investment projects in heavy industry. I subsequently worked in debt capital markets and private equity before becoming an independent consultant. I’d now like to explore [how language models could help analysts revisit their forecasts](index.qmd#finance-and-nlp) when a company changes its plans.
 
-One question I would particularly like to investigate is how a language model could help an analyst revisit earlier conclusions. If a company revises its guidance, which assumptions in the analysis have changed? Which conclusions still hold, and what evidence supports them?
+### Independent financial consulting {#financial-consulting}
 
-I passed Levels I and II of the CFA Program in 2009 and 2011, respectively.
+*April 2014 – March 2018*
+
+I worked part-time as an independent consultant, building financial models, researching markets and advising clients on deal structures. I prepared the supporting documents and presented proposals to prospective investors. My clients included businesses in digital services, payments and hospitality, as well as companies supplying oil refineries.
+
+### Pokrovka Finance · Private Equity Associate {#private-equity}
+
+*Moscow · April 2010 – April 2014*
+
+I worked with the management teams of current and prospective portfolio companies on business plans, financial models and restructuring proposals. I usually had five or six projects running concurrently and supervised one or two analysts, depending on the project.
+
+I was part of the team responsible for the post-merger integration of Russian Railways’ locomotive repair and overhaul business. The business employed about 24,000 people and had factories in ten regions.
+
+### Debt capital markets {#debt-capital-markets}
+
+I worked as a debt capital markets analyst at two firms in Moscow. Of the ten investment memoranda I wrote, four were public.
+
+- **Troika Dialog** · *September 2009 – January 2010*. I prepared six investment memoranda and more than 30 pitches, working in Russian and English. I also worked on credit rating advisory projects. The sectors I covered included banking, aviation and power generation.
+- **URALSIB Capital** · *May 2008 – September 2009*. I wrote four investment memoranda and analysed issuers and risks for bond placements. I also worked on put options and two debt restructurings.
+
+### Investment project analysis {#investment-project-analysis}
+
+**ZUMK-Invest** · *Perm · January 2007 – January 2008*
+
+I joined as a lead specialist and was promoted to Head of the Investment Project Department after nine months. I prepared business plans, cash flow forecasts and budgets for projects in heavy machinery and coal mining. I also monitored the projects and reported on their progress to the board’s investment committee.
+
+**Ermak Investment Group · Market Analytics Trainee** · *Perm · Summer 2006*
+
+### Financial qualifications {#financial-qualifications}
+
+I passed Level I of the CFA Program in 2009 and Level II in 2011, both on my first attempt.
 
 ## Education {#education}
 
 - **PhD in Artificial Intelligence, cum laude**, University of Granada, 2026. [Thesis on hybrid conversational systems](https://hdl.handle.net/10481/114801).
 - **Master's degree in Artificial Intelligence**, Universitat Politècnica de Catalunya, 2021. My thesis examined how linguistic information could help reduce gender bias in neural machine translation.
-- **Specialist degree in Economics and Mathematics, with honours**, Perm State University, 2007. My thesis concerned multilevel optimisation.
+- **Specialist degree in Economics and Mathematics, with honours**, Perm State University, 2007. I specialised in Mathematical Methods in Economics and wrote my thesis on multilevel optimisation.
 
 ## Research record and contact {#research-record-and-contact}
 
